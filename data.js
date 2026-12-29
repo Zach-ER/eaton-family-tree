@@ -572,23 +572,23 @@ window.EATON_WATERSHED = {
       phase: "Part 1 · Going Back ↑",
       dir: "up",
       num: "04",
-      era: "1629 – 1643",
-      title: "The First Arrivals in New England",
+      era: "1629 – 1640",
+      title: "The First Arrivals: The Great Migration Fleet",
       subtitle: "Not the 1620 Mayflower—the 1629 Second Mayflower",
       conf: "verified",
-      camera: { x: 1230, y: 580, zoom: 0.62 },
-      focusNodes: ["n_kimball", "n_mayflower2", "n_mackworth", "n_elderwhite", "n_ri_founders", "n_prescott_sr", "n_johneaton"],
-      focusStreams: ["white", "prescott", "eaton_ns", "kimball", "ri", "greene_b2", "hoyt", "mackworth"],
+      camera: { x: 1210, y: 550, zoom: 0.66 },
+      focusNodes: ["n_kimball", "n_mayflower2", "n_prescott_sr", "n_johneaton"],
+      focusStreams: ["white", "prescott", "eaton_ns", "kimball", "ri", "greene_b2", "hoyt", "mackworth", "dane"],
       geo: "hartford",
       story: [
-        "Most of Clif’s colonial ancestors arrived in an 11-year window between <strong>1629 and 1640</strong> during the Puritan Great Migration.",
-        "The earliest verified arrival is <strong>Richard Ingersoll</strong>, who landed at Salem on <strong>15 May 1629</strong> aboard a <em>second</em> ship named the <em>Mayflower</em>. He was followed by <strong>Arthur Mackworth</strong> (c. 1630, Casco Bay, Maine), <strong>Elder John White</strong> (1632, <em>Lyon</em>—whose first Cambridge homelot on Cow-Yard Row is where <strong>Harvard’s Widener Library</strong> now stands!), <strong>Richard Kimball</strong> (1634), <strong>Surgeon John Greene</strong> & <strong>William Arnold</strong> (June 1635), <strong>Samuel Gorton</strong> (1637), <strong>Sgt. John Hoyt</strong> & <strong>John Eaton Sr.</strong> (1639–40), and <strong>John Prescott</strong> (1640)."
+        "Most of Clif’s colonial ancestors crossed the North Atlantic in a tight 11-year window between <strong>1629 and 1640</strong> during the Puritan Great Migration.",
+        "The earliest verified arrival is <strong>Richard Ingersoll</strong>, who landed at Salem on <strong>15 May 1629</strong> aboard a <em>second</em> ship named the <em>Mayflower</em> (Higginson Fleet)—just nine years after Plymouth. Behind him came the rest of the crossing wave: the <strong><em>Lyon</em></strong> (1632), <strong>Richard Kimball</strong> on the <strong><em>Elizabeth</em></strong> (1634), the <strong><em>James</em></strong> (1635), <strong>John Eaton Sr.</strong> (Salisbury &amp; Haverhill, 1639–40), and <strong>John Prescott</strong> (Lancaster, 1640)."
       ],
       historyLesson: {
         title: "Repeated Ancestors on the Chart",
-        text: "Because colonial New England towns were small, a few ancestors appear more than once: the Eaton sisters descend from Surgeon John Greene twice (through two of his sons) and from Capt. Jonas Prescott three separate times."
+        text: "Because colonial New England towns were small, a few immigrants appear multiple times in the tree: the Eaton sisters descend from Surgeon John Greene twice (through two of his sons) and from Capt. Jonas Prescott three separate times."
       },
-      plates: ["monWidener", "monMackworth", "kellogg16", "arnold119"]
+      plates: []
     },
     {
       id: "up_headwaters",
@@ -649,9 +649,9 @@ window.EATON_WATERSHED = {
       title: "Colonial Foundings: Hartford, Rhode Island & Casco Bay",
       subtitle: "Early New England Towns & Religious Dissenters",
       conf: "verified",
-      camera: { x: 1180, y: 660, zoom: 0.90 },
-      focusNodes: ["n_elderwhite", "n_ri_founders", "n_mackworth", "n_prescott_sr", "n_johneaton"],
-      focusStreams: ["white", "ri", "london", "mackworth", "prescott", "eaton_ns"],
+      camera: { x: 1180, y: 660, zoom: 0.68 },
+      focusNodes: ["n_elderwhite", "n_ri_founders", "n_mackworth"],
+      focusStreams: ["white", "ri", "london", "mackworth"],
       geo: "hartford",
       story: [
         "Early New England quickly split into rival colonies, and direct ancestors were among the earliest settlers of five towns across four colonial provinces.",
@@ -661,7 +661,7 @@ window.EATON_WATERSHED = {
         title: "American History · Early Self-Government",
         text: "Hooker’s Hartford settlers drafted the 1639 Fundamental Orders—often cited as America’s first written constitution—while Rhode Island became the first colony built around separation of church and state."
       },
-      plates: ["monHartford", "monWidener", "monCharterOak", "monMackworth"]
+      plates: ["monHartford", "monWidener", "monCharterOak", "kellogg16", "monMackworth"]
     },
     {
       id: "hist_salem",

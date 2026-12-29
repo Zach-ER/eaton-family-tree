@@ -439,8 +439,48 @@
     el.title = info.tip;
   }
 
+  function applyStopFocus(stop) {
+    const showAll = !stop.focusStreams || stop.focusStreams.length === 0;
+    const focusStreamSet = new Set(stop.focusStreams || []);
+    const focusNodeSet = new Set(stop.focusNodes || []);
+
+    streamsLayer.querySelectorAll(".stream-group").forEach((g) => {
+      const id = g.getAttribute("data-stream");
+      g.classList.toggle("is-focus", showAll || focusStreamSet.has(id));
+      g.classList.toggle("is-dim", !showAll && !focusStreamSet.has(id));
+    });
+
+    nodesLayer.querySelectorAll(".node-group").forEach((g) => {
+      const id = g.getAttribute("data-node");
+      g.classList.toggle("is-focus", !showAll && focusNodeSet.has(id));
+      g.classList.toggle("is-dim", !showAll && !focusNodeSet.has(id));
+    });
+  }
+
+  function bindSpotlightControls() {
+    const btnClear = document.getElementById("btnClearSpotlight");
+    if (btnClear) {
+      btnClear.addEventListener("click", () => {
+        state.selectedNodeId = null;
+        const box = document.getElementById("nodeSpotlight");
+        if (box) box.remove();
+        const curStop = DATA.stops[state.stopIdx];
+        applyStopFocus(curStop);
+        flyToStopCamera(curStop, true);
+      });
+    }
+    const btnJump = document.getElementById("btnJumpChapter");
+    if (btnJump) {
+      btnJump.addEventListener("click", () => {
+        const targetIdx = Number(btnJump.getAttribute("data-stop"));
+        state.selectedNodeId = null;
+        goToStop(targetIdx, true);
+      });
+    }
+  }
+
   function inspectNode(n) {
-    // 1. Always reveal the story panel if the user had hidden it!
+    // 1. Reveal the story panel if hidden, WITHOUT losing the user's current tour chapter!
     if (state.cardHidden) {
       state.cardHidden = false;
       storyCard.classList.remove("is-hidden");
@@ -448,17 +488,31 @@
     }
     state.selectedNodeId = n.id;
 
-    // 2. Load the matching historical chapter & highlight the clicked node's spotlight card at the top!
-    goToStop(n.stopIdx, false);
+    // 2. Replace or insert just the clicked medallion's spotlight card at the top of the current story pane
+    const existing = document.getElementById("nodeSpotlight");
+    if (existing) existing.remove();
+    const spotHtml = renderNodeSpotlightHtml(n.id);
+    if (spotHtml) {
+      storyBody.insertAdjacentHTML("afterbegin", spotHtml);
+      storyBody.scrollTop = 0;
+      bindSpotlightControls();
+      const spotBox = document.getElementById("nodeSpotlight");
+      if (spotBox) {
+        spotBox.querySelectorAll("[data-plate]").forEach((btn) => {
+          btn.addEventListener("click", () => openLightbox(btn.getAttribute("data-plate")));
+        });
+      }
+    }
 
-    // 3. Center the camera right onto the clicked medallion itself (smooth glide!)
+    // 3. Center the camera smoothly on the clicked medallion
     const targetZoom = Math.max(state.zoom, 0.96);
     state.camX = n.x;
     state.camY = n.y;
     state.zoom = Math.min(1.35, targetZoom);
     applyCamera(true);
 
-    // 4. Make sure the clicked medallion itself glows in full focus
+    // 4. Keep current chapter context while highlighting the clicked medallion itself
+    applyStopFocus(DATA.stops[state.stopIdx]);
     nodesLayer.querySelectorAll(".node-group").forEach((g) => {
       const id = g.getAttribute("data-node");
       if (id === n.id) {
@@ -482,6 +536,11 @@
         return `<button class="plate-thumb" type="button" data-plate="${pl.id}"><img src="${pl.src}" alt="${pl.title}" loading="lazy" /><span>${pl.title}</span></button>`;
       }).join("") + `</div>`;
     }
+    let jumpHtml = "";
+    const targetStop = DATA.stops[n.stopIdx];
+    if (targetStop && n.stopIdx !== state.stopIdx) {
+      jumpHtml = `<button class="spotlight-jump" id="btnJumpChapter" type="button" data-stop="${n.stopIdx}">Go to Stop ${targetStop.num}: ${targetStop.title} →</button>`;
+    }
     return `
       <div class="node-spotlight" id="nodeSpotlight">
         <div class="spotlight-top">
@@ -495,16 +554,15 @@
         </div>
         <p class="spotlight-text">${det.text}</p>
         ${spotPlatesHtml}
+        ${jumpHtml}
       </div>
     `;
   }
 
-  function goToStop(idx, animate = true, keepSpotlight = false) {
+  function goToStop(idx, animate = true) {
     const total = DATA.stops.length;
     state.stopIdx = ((idx % total) + total) % total;
-    if (!keepSpotlight && !animate) {
-      // keepSpotlight only when called from inspectNode right below
-    }
+    state.selectedNodeId = null;
     const stop = DATA.stops[state.stopIdx];
 
     // 1. Update top phase pill
@@ -549,16 +607,7 @@
 
     storyBody.innerHTML = bodyHtml;
     storyBody.scrollTop = 0;
-
-    const btnClear = document.getElementById("btnClearSpotlight");
-    if (btnClear) {
-      btnClear.addEventListener("click", () => {
-        state.selectedNodeId = null;
-        const box = document.getElementById("nodeSpotlight");
-        if (box) box.remove();
-        flyToStopCamera(DATA.stops[state.stopIdx], true);
-      });
-    }
+    bindSpotlightControls();
 
     // Bind inline archival plate buttons
     storyBody.querySelectorAll("[data-plate]").forEach((btn) => {
@@ -570,22 +619,8 @@
     btnPrev.disabled = state.stopIdx === 0;
     btnNext.textContent = getNextButtonLabel(state.stopIdx);
 
-    // 4. Highlight active rivers & nodes (all illuminated on overview/finale!)
-    const showAll = stop.focusStreams.length === 0;
-    const focusStreamSet = new Set(stop.focusStreams);
-    const focusNodeSet = new Set(stop.focusNodes);
-
-    streamsLayer.querySelectorAll(".stream-group").forEach((g) => {
-      const id = g.getAttribute("data-stream");
-      g.classList.toggle("is-focus", showAll || focusStreamSet.has(id));
-      g.classList.toggle("is-dim", !showAll && !focusStreamSet.has(id));
-    });
-
-    nodesLayer.querySelectorAll(".node-group").forEach((g) => {
-      const id = g.getAttribute("data-node");
-      g.classList.toggle("is-focus", !showAll && focusNodeSet.has(id));
-      g.classList.toggle("is-dim", !showAll && !focusNodeSet.has(id));
-    });
+    // 4. Highlight active lines & medallions (all illuminated on overview)
+    applyStopFocus(stop);
 
     // 5. Update bottom scrubber dots & synced antique mini-map
     dockTrack.querySelectorAll(".dock-dot").forEach((dot, i) => {

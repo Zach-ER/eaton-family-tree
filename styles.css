@@ -596,6 +596,25 @@ body {
   line-height: 1.52;
   color: var(--ink-soft);
 }
+.spotlight-jump {
+  display: inline-block;
+  margin-top: 0.65rem;
+  padding: 0.34rem 0.68rem;
+  border-radius: 5px;
+  border: 1px solid var(--rule-strong);
+  background: #f5ebd4;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.spotlight-jump:hover {
+  background: #ebd8b0;
+  border-color: var(--ink);
+}
 
 .history-beat {
   margin: 0.85rem 0 0.95rem;
