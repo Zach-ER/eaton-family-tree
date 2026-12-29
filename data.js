@@ -379,7 +379,7 @@ window.EATON_WATERSHED = {
 
     // SALEM SPLIT (REV. DANE vs SHELDON) -> MERGE -> PATERNAL EATON -> CIVIL WAR
     { id: "dane",     name: "Andover / Rev. Francis Dane", color: "#6b3f7d", width: 6.5, kind: "main",
-      d: "M 1785 720 C 1785 900, 1785 1010, 1785 1160 C 1785 1440, 1805 1620, 1845 1780" },
+      d: "M 1785 310 C 1785 520, 1785 840, 1785 1160 C 1785 1440, 1805 1620, 1845 1780" },
     { id: "sheldon",  name: "Salem / Sheldon Stream", color: "#9c3f6b", width: 6, kind: "main",
       d: "M 1925 690 C 1925 880, 1925 1000, 1925 1160 C 1925 1440, 1895 1620, 1845 1780" },
     { id: "paternal_eaton", name: "Derry NH / Paternal Eaton (Civil War)", color: "#6b3f7d", width: 9, kind: "main",
@@ -424,6 +424,7 @@ window.EATON_WATERSHED = {
     { id: "n_somerset",  x: 1240, y: 240,  r: 12, color: "#1f6f68", kind: "seed", year: "1543–1550", label: "Arnold & Greene", sub: "Ilchester & Dorset", stopIdx: 4 },
     { id: "n_white_eng", x: 680,  y: 260,  r: 13, color: "#b87d1e", kind: "seed", year: "1585", label: "Robert White & Bridget Allgar", sub: "Shalford, Essex", stopIdx: 4 },
     { id: "n_ingersoll_eng", x: 1570, y: 280, r: 11, color: "#2c528c", kind: "seed", year: "1587", label: "Richard Ingersoll", sub: "Edworth, Bedfordshire", stopIdx: 4 },
+    { id: "n_dane_eng",   x: 1785, y: 310, r: 11, color: "#6b3f7d", kind: "seed", year: "1615–1636", label: "John & Francis Dane", sub: "Bishop's Stortford, Herts → MA", stopIdx: 4 },
     { id: "n_london",    x: 1350, y: 320,  r: 11, color: "#1f6f68", kind: "seed", year: "1608", label: "Mary Maplet", sub: "City of London (Guildhall)", stopIdx: 4 },
     { id: "n_kimball",   x: 1110, y: 360,  r: 11, color: "#9c5a22", kind: "seed", year: "1634", label: "Richard Kimball", sub: "Rattlesden, Suffolk · Elizabeth", stopIdx: 3 },
 
@@ -434,7 +435,6 @@ window.EATON_WATERSHED = {
     { id: "n_ri_founders",x: 1240, y: 680, r: 14, color: "#1f6f68", kind: "milestone", year: "1635–1643", label: "William Arnold & Surgeon Greene", sub: "Providence & Warwick (2× Ancestor)", stopIdx: 6 },
     { id: "n_prescott_sr",x: 860,  y: 690, r: 11, color: "#a63a2b", kind: "milestone", year: "1640", label: "John Prescott", sub: "Lancaster, MA", stopIdx: 3 },
     { id: "n_sheldon_me", x: 1925, y: 690, r: 11, color: "#9c3f6b", kind: "seed", year: "c. 1630–1664", label: "Sheldon & Scadlock", sub: "Biddeford, Maine → Salem", stopIdx: 7 },
-    { id: "n_dane_eng",   x: 1785, y: 720, r: 11, color: "#6b3f7d", kind: "seed", year: "1615–1636", label: "John & Francis Dane", sub: "Bishop's Stortford, Herts → MA", stopIdx: 7 },
     { id: "n_johneaton",  x: 1030, y: 740, r: 11, color: "#9c5a22", kind: "milestone", year: "1639–40", label: "John Eaton Sr.", sub: "Salisbury & Haverhill", stopIdx: 3 },
 
     // COLONIAL BRAIDS, SALEM & FRONTIER WARS (1680–1756)
