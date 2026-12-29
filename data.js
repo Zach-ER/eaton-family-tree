@@ -36,7 +36,7 @@ window.EATON_WATERSHED = {
     }
   },
 
-  // 17 real, highlighted primary archival scans in ./images/
+  // 32 primary archival scans, historic portraits, and landmark/monument plates in ./images/
   plates: {
     kellogg16: {
       id: "kellogg16",
@@ -60,7 +60,7 @@ window.EATON_WATERSHED = {
       id: "arnold119",
       src: "images/arnold_1935_p119_susanna.jpg",
       title: "The Arnold Memorial — William Arnold to Silas Weaver (1935)",
-      year: "1716–1758 / pub. 1935",
+      year: "1716–1761 / pub. 1935",
       conf: "verified",
       citation: "Elisha Stephen Arnold, The Arnold Memorial (1935), p. 119, Entry #70.",
       caption: "Proves Susanna Arnold (Philip, Stephen, Stephen, William) married Jabez Greene Jr. (son of Jabez & Mary Barton Greene) in 1735, and their daughter Susanna Greene married Silas Weaver."
@@ -108,16 +108,16 @@ window.EATON_WATERSHED = {
       year: "19 Nov 1925",
       conf: "primary",
       citation: "Newburyport Daily News, 19 November 1925, p. 8.",
-      caption: "Married at 6 Park Street, Newburyport 'under an arch of pink chrysanthemums and a lighted wedding bell of pink and white rose petals.'"
+      caption: "Married 18 November 1925 at 6 Park Street, Newburyport 'under an arch of pink chrysanthemums and a lighted wedding bell of pink and white rose petals.'"
     },
     baseball1945: {
       id: "baseball1945",
       src: "images/news_1945_wink_baseball.jpg",
-      title: "Clif Eaton's .438 Senior Baseball Season (1945)",
+      title: "Clif Eaton's Bylined Doubleheader Report (1945)",
       year: "2 Jun 1945",
       conf: "primary",
       citation: "Newburyport Daily News, 2 June 1945, p. 6.",
-      caption: "Newburyport High School sports coverage spotlighting Clif 'Wink' Eaton batting .438 while also reporting local sports for the Daily News."
+      caption: "Clif 'Wink' Eaton's own bylined game story ('DOUBLE WIN BY CLIPPER! / By CLIFTON H. EATON') from the day he caught Game 1 with 10 putouts and 0 errors during his .438 championship season."
     },
     grad1945: {
       id: "grad1945",
@@ -135,7 +135,7 @@ window.EATON_WATERSHED = {
       year: "9 Sep 1950",
       conf: "primary",
       citation: "Newburyport Daily News, 9 September 1950, p. 1.",
-      caption: "Front-page obituary for Frank Hoyt (1875–1950), founder of Hoyt's Drug Store on Pleasant Street, remembered as 'the man with a heart for the poor and unfortunate.'"
+      caption: "Front-page obituary for Frank Hoyt (1875–1950), founder of Hoyt's Drug Store on Pleasant Street—later remembered in a 28 Sep 1950 tribute letter as 'the man with a heart for the poor and unfortunate.'"
     },
     malcolm1955: {
       id: "malcolm1955",
@@ -288,7 +288,7 @@ window.EATON_WATERSHED = {
       year: "Charter Street, Salem, MA",
       conf: "verified",
       citation: "Salem Witch Trials Memorial, Salem, MA (Wikimedia Commons).",
-      caption: "Granite memorial honoring the 20 victims executed in 1692—the crisis fought by the Eaton sisters' 9× great-grandfather Rev. Francis Dane in Andover while their 8× great-aunt Susannah Sheldon testified in Salem Village."
+      caption: "Granite memorial honoring the 20 victims executed in 1692—the crisis fought by the Eaton sisters' 9× great-grandfather Rev. Francis Dane in Andover while their 8× great-grand-aunt Susannah Sheldon testified in Salem Village."
     },
     monPrescott: {
       id: "monPrescott",
@@ -324,7 +324,7 @@ window.EATON_WATERSHED = {
       year: "Pugwash, Nova Scotia",
       conf: "verified",
       citation: "Thinkers' Lodge National Historic Site, Pugwash, Nova Scotia (CC BY-SA 4.0 / Wikimedia Commons).",
-      caption: "Cyrus S. Eaton's Nova Scotia lodge where 22 Western and Soviet physicists met in July 1957 following the Russell–Einstein Manifesto—launching the organization that won the 1995 Nobel Peace Prize."
+      caption: "Cyrus S. Eaton's Nova Scotia lodge where 22 scientists from East and West met in July 1957 following the Russell–Einstein Manifesto—launching the organization that won the 1995 Nobel Peace Prize."
     }
   },
 
@@ -341,37 +341,37 @@ window.EATON_WATERSHED = {
   // 7 Hand-Tinted Antique Pigment River Streams + Engraved Side-Channel Forks
   // Coordinates live in 2400 x 3200 world space (top = 1504, bottom = 2015)
   streams: [
-    // MAIN RIVERS
+    // MAIN LINES
     { id: "white",    name: "Essex / White",         color: "#b87d1e", width: 7, kind: "main",
-      d: "M 680 260 C 680 420, 690 500, 690 660 C 690 920, 740 1200, 970 1500 C 1020 1580, 1020 1700, 1040 1850" },
+      d: "M 680 260 C 680 420, 690 500, 690 660 C 690 920, 740 1200, 970 1500" },
     { id: "prescott", name: "Yorkshire / Prescott",  color: "#a63a2b", width: 7, kind: "main",
       d: "M 860 190 C 860 360, 860 520, 860 690 C 860 800, 860 870, 860 960 C 860 1100, 870 1170, 870 1260 C 870 1520, 940 1720, 1040 1850" },
-    // Triple-braid accent loops on Capt. Jonas Prescott (you descend 3× from him!)
+    // Triple-braid accent loops on Capt. Jonas Prescott (3× descent)
     { id: "prescott_b1", name: "Prescott Braid 2", color: "#a63a2b", width: 3.2, kind: "braid",
       d: "M 860 960 C 805 1060, 810 1320, 905 1600 C 950 1730, 1000 1800, 1040 1850" },
     { id: "prescott_b2", name: "Prescott Braid 3", color: "#a63a2b", width: 3.2, kind: "braid",
       d: "M 860 960 C 915 1060, 915 1300, 945 1580 C 970 1720, 1015 1790, 1040 1850" },
 
     { id: "eaton_ns", name: "Warwickshire / Eaton",  color: "#9c5a22", width: 7.5, kind: "main",
-      d: "M 1030 220 C 1030 420, 1030 560, 1030 740 C 1030 1080, 1010 1340, 970 1500 C 1020 1620, 1030 1740, 1040 1850" },
+      d: "M 1030 220 C 1030 420, 1030 560, 1030 740 C 1030 1080, 970 1360, 970 1500 C 970 1620, 1020 1740, 1040 1850" },
     { id: "kimball",  name: "Suffolk / Kimball",     color: "#9c5a22", width: 4, kind: "braid",
-      d: "M 1110 360 C 1110 510, 1100 620, 1090 740 C 1080 1050, 1050 1320, 970 1500" },
+      d: "M 1110 315 C 1110 490, 1100 610, 1090 740 C 1080 1050, 1050 1320, 970 1500" },
 
     { id: "ri",       name: "Rhode Island / Greene & Arnold", color: "#1f6f68", width: 7.5, kind: "main",
       d: "M 1240 240 C 1240 420, 1240 530, 1240 680 C 1240 880, 1240 1000, 1240 1140 C 1240 1320, 1220 1440, 1180 1560 C 1140 1690, 1090 1770, 1040 1850" },
-    // Double-braid accent loop on Surgeon John Greene (via both sons James & Thomas!)
+    // Double-braid accent loop on Surgeon John Greene (via both sons James & Thomas)
     { id: "greene_b2", name: "Surgeon John Greene Double Braid", color: "#1f6f68", width: 3.5, kind: "braid",
       d: "M 1240 680 C 1185 800, 1185 1000, 1240 1140" },
     { id: "london",   name: "City of London / Maplet-Gorton", color: "#1f6f68", width: 4.5, kind: "braid",
       d: "M 1350 320 C 1340 500, 1320 620, 1300 760 C 1285 920, 1265 1040, 1240 1140" },
     { id: "payzant",  name: "Normandy / Payzant Huguenots", color: "#2b5d82", width: 5.5, kind: "main",
-      d: "M 1475 1130 C 1505 1280, 1485 1475, 1330 1620 C 1270 1740, 1150 1800, 1040 1850" },
+      d: "M 1475 1130 C 1500 1320, 1425 1560, 1310 1730 C 1245 1825, 1145 1845, 1040 1850" },
 
-    // NOVA SCOTIA DELTA COMBINED RIVER -> FANNIE KATE BROWN -> NEWBURYPORT
-    { id: "ns_main",  name: "Nova Scotia Delta → Newburyport", color: "#a86b1e", width: 12, kind: "main",
+    // NOVA SCOTIA HUB COMBINED LINE -> FANNIE KATE BROWN -> NEWBURYPORT
+    { id: "ns_main",  name: "Nova Scotia Hub → Newburyport", color: "#a86b1e", width: 12, kind: "main",
       d: "M 1040 1850 C 1040 2060, 1110 2220, 1260 2370 C 1330 2440, 1360 2520, 1410 2640" },
 
-    // INGERSOLL / MACKWORTH / LURVEY / HOYT STREAM
+    // INGERSOLL / MACKWORTH / LURVEY / HOYT LINE
     { id: "hoyt",     name: "Ingersoll / Lurvey / Hoyt", color: "#2c528c", width: 7.5, kind: "main",
       d: "M 1570 280 C 1570 420, 1570 500, 1570 590 C 1570 960, 1570 1360, 1570 1670 C 1570 1980, 1520 2180, 1460 2290 C 1410 2370, 1340 2370, 1260 2370" },
     { id: "mackworth", name: "Falmouth ME / Mackworth", color: "#2c528c", width: 4.5, kind: "braid",
@@ -380,114 +380,114 @@ window.EATON_WATERSHED = {
     // SALEM SPLIT (REV. DANE vs SHELDON) -> MERGE -> PATERNAL EATON -> CIVIL WAR
     { id: "dane",     name: "Andover / Rev. Francis Dane", color: "#6b3f7d", width: 6.5, kind: "main",
       d: "M 1785 310 C 1785 520, 1785 840, 1785 1160 C 1785 1440, 1805 1620, 1845 1780" },
-    { id: "sheldon",  name: "Salem / Sheldon Stream", color: "#9c3f6b", width: 6, kind: "main",
+    { id: "sheldon",  name: "Salem / Sheldon Line", color: "#9c3f6b", width: 6, kind: "main",
       d: "M 1925 690 C 1925 880, 1925 1000, 1925 1160 C 1925 1440, 1895 1620, 1845 1780" },
     { id: "paternal_eaton", name: "Derry NH / Paternal Eaton (Civil War)", color: "#6b3f7d", width: 9, kind: "main",
       d: "M 1845 1780 C 1845 1940, 1780 2070, 1720 2200 C 1650 2350, 1560 2500, 1410 2640" },
     { id: "joseph_eaton", name: "Londonderry NH / Joseph Eaton (Open pre-1795)", color: "#6b3f7d", width: 4.5, kind: "open",
       d: "M 1715 1860 C 1715 2000, 1718 2100, 1720 2200" },
 
-    // CLIFTON EATON COMBINED RIVER -> CLIF & RUTH -> THE EATON SISTERS
+    // CLIFTON EATON COMBINED LINE -> CLIF & RUTH -> THE EATON SISTERS
     { id: "clif_final", name: "Clif 'Wink' Eaton", color: "#8f5414", width: 13.5, kind: "main",
       d: "M 1410 2640 C 1450 2725, 1495 2785, 1540 2845" },
     { id: "eaton_sisters", name: "The Eaton Sisters", color: "#8f5414", width: 14.5, kind: "main",
       d: "M 1540 2845 C 1540 2910, 1540 2970, 1540 3030" },
 
-    // RUTH MCDONALD PARALLEL CELTIC RIVER + OPEN ADOPTION SPRING
+    // RUTH MCDONALD ADOPTIVE LINE + OPEN ADOPTION BRANCH
     { id: "ruth_adoptive", name: "Ruth McDonald Adoptive (Scotland · London · Cornwall · Co. Down)", color: "#2b6e49", width: 8.5, kind: "main",
-      d: "M 2080 1620 C 2080 1880, 2060 2120, 2030 2340 C 1990 2560, 1930 2700, 1860 2765 C 1760 2825, 1640 2845, 1540 2845" },
-    { id: "ruth_bio_open", name: "Ruth's Uncharted 1927 Biological Spring", color: "#b87d1e", width: 4.5, kind: "open",
+      d: "M 2080 1575 C 2080 1850, 2060 2120, 2030 2340 C 1990 2560, 1930 2700, 1860 2765 C 1760 2825, 1640 2845, 1540 2845" },
+    { id: "ruth_bio_open", name: "Ruth's Uncharted 1927 Biological Line", color: "#b87d1e", width: 4.5, kind: "open",
       d: "M 2180 2560 C 2120 2655, 1990 2725, 1860 2765" },
 
-    // SIDE-CHANNEL DETOUR FORKS (Famous Relatives & Historical Interludes!)
-    { id: "fork_dickinson", name: "Detour: Emily Dickinson", color: "#9c6814", width: 4.5, kind: "fork",
+    // SIDE-FORKS (Famous Relatives & Historical Interludes)
+    { id: "fork_dickinson", name: "Cousin Branch: Emily Dickinson", color: "#9c6814", width: 4.5, kind: "fork",
       d: "M 680 260 C 520 340, 380 500, 330 740" },
-    { id: "fork_prescott",  name: "Detour: Col. William Prescott", color: "#a63a2b", width: 4.5, kind: "fork",
+    { id: "fork_prescott",  name: "Cousin Branch: Col. William Prescott", color: "#a63a2b", width: 4.5, kind: "fork",
       d: "M 860 960 C 660 1010, 470 1070, 340 1160" },
-    { id: "fork_lydia",     name: "Detour: Sister Lydia Longley", color: "#a63a2b", width: 4.5, kind: "fork",
-      d: "M 870 1260 C 680 1330, 490 1420, 350 1510" },
-    { id: "fork_pugwash",   name: "Detour: Cyrus S. Eaton & Pugwash", color: "#9c6218", width: 4.5, kind: "fork",
+    { id: "fork_lydia",     name: "Relative Branch: Sister Lydia Longley", color: "#a63a2b", width: 4.5, kind: "fork",
+      d: "M 870 1260 C 680 1310, 490 1360, 350 1415" },
+    { id: "fork_pugwash",   name: "Cousin Branch: Cyrus S. Eaton & Pugwash", color: "#9c6218", width: 4.5, kind: "fork",
       d: "M 1040 1850 C 780 1900, 540 1960, 360 2060" },
-    { id: "fork_arnold",    name: "Detour: Benedict Arnold", color: "#9e2431", width: 4.5, kind: "fork",
+    { id: "fork_arnold",    name: "Cousin Branch: Benedict Arnold", color: "#9e2431", width: 4.5, kind: "fork",
       d: "M 1240 680 C 1340 730, 1400 790, 1420 880" },
-    { id: "fork_greene",    name: "Detour: Maj. Gen. Nathanael Greene", color: "#1f6f68", width: 4.5, kind: "fork",
+    { id: "fork_greene",    name: "Cousin Branch: Maj. Gen. Nathanael Greene", color: "#1f6f68", width: 4.5, kind: "fork",
       d: "M 1240 1140 C 1340 1190, 1400 1250, 1420 1340" },
-    { id: "fork_susannah",  name: "Detour: Susannah Sheldon & John Proctor", color: "#9e2431", width: 4.5, kind: "fork",
+    { id: "fork_susannah",  name: "Relative Branch: Susannah Sheldon & John Proctor", color: "#9e2431", width: 4.5, kind: "fork",
       d: "M 1925 1160 C 2060 1200, 2160 1250, 2220 1340" }
   ],
 
-  // Clickable nodes plotted right onto the watershed canvas
+  // Clickable medallions plotted on the chart (standardized dates: lifespans for people, m. YYYY for couples, explicit tags for arrivals/events/hubs)
   nodes: [
-    // HEADWATERS (1504–1628)
-    { id: "n_gawkroger", x: 860,  y: 190,  r: 13, color: "#a63a2b", kind: "seed", year: "c. 1504", label: "Richard Gawkroger", sub: "Sowerby, Yorkshire · Oldest Ancestor", stopIdx: 4 },
-    { id: "n_eaton_eng", x: 1030, y: 220,  r: 12, color: "#9c5a22", kind: "seed", year: "c. 1535", label: "Thomas Eaton", sub: "Rowington, Warwickshire", stopIdx: 4 },
-    { id: "n_somerset",  x: 1240, y: 240,  r: 12, color: "#1f6f68", kind: "seed", year: "1543–1550", label: "Arnold & Greene", sub: "Ilchester & Dorset", stopIdx: 4 },
-    { id: "n_white_eng", x: 680,  y: 260,  r: 13, color: "#b87d1e", kind: "seed", year: "1585", label: "Robert White & Bridget Allgar", sub: "Shalford, Essex", stopIdx: 4 },
-    { id: "n_ingersoll_eng", x: 1570, y: 280, r: 11, color: "#2c528c", kind: "seed", year: "1587", label: "Richard Ingersoll", sub: "Edworth, Bedfordshire", stopIdx: 4 },
-    { id: "n_dane_eng",   x: 1785, y: 310, r: 11, color: "#6b3f7d", kind: "seed", year: "1615–1636", label: "John & Francis Dane", sub: "Bishop's Stortford, Herts → MA", stopIdx: 4 },
-    { id: "n_london",    x: 1350, y: 320,  r: 11, color: "#1f6f68", kind: "seed", year: "1608", label: "Mary Maplet", sub: "City of London (Guildhall)", stopIdx: 4 },
-    { id: "n_kimball",   x: 1110, y: 360,  r: 11, color: "#9c5a22", kind: "seed", year: "1634", label: "Richard Kimball", sub: "Rattlesden, Suffolk · Elizabeth", stopIdx: 3 },
+    // OLD ENGLAND ORIGINS (1504–1636)
+    { id: "n_gawkroger", x: 860,  y: 190,  r: 13, color: "#a63a2b", kind: "seed", year: "c. 1504–1570", label: "Richard Gawkroger", sub: "Sowerby, Yorkshire · Oldest Ancestor", stopIdx: 4 },
+    { id: "n_eaton_eng", x: 1030, y: 220,  r: 12, color: "#9c5a22", kind: "seed", year: "c. 1535–1571", label: "Thomas Eaton", sub: "Rowington, Warwickshire", stopIdx: 4 },
+    { id: "n_somerset",  x: 1240, y: 240,  r: 12, color: "#1f6f68", kind: "seed", year: "Origins · 1543–1550", label: "Arnold & Greene", sub: "Ilchester & Dorset", stopIdx: 4 },
+    { id: "n_white_eng", x: 680,  y: 260,  r: 13, color: "#b87d1e", kind: "seed", year: "m. 1585", label: "Robert White & Bridget Allgar", sub: "Shalford, Essex", stopIdx: 4 },
+    { id: "n_ingersoll_eng", x: 1570, y: 280, r: 11, color: "#2c528c", kind: "seed", year: "1587–1644", label: "Richard Ingersoll", sub: "Edworth, Bedfordshire", stopIdx: 4 },
+    { id: "n_dane_eng",   x: 1785, y: 310, r: 11, color: "#6b3f7d", kind: "seed", year: "Arr. c. 1636", label: "John & Francis Dane", sub: "Bishop's Stortford, Herts → MA", stopIdx: 4 },
+    { id: "n_kimball",   x: 1110, y: 315,  r: 11, color: "#9c5a22", kind: "seed", year: "Arr. 1634", label: "Richard Kimball", sub: "Rattlesden, Suffolk · Elizabeth", stopIdx: 3 },
+    { id: "n_london",    x: 1350, y: 320,  r: 11, color: "#1f6f68", kind: "seed", year: "bap. 1608/9", label: "Mary Maplet", sub: "City of London (Guildhall)", stopIdx: 4 },
 
     // GREAT MIGRATION (1629–1643)
-    { id: "n_mayflower2", x: 1570, y: 590, r: 14, color: "#2c528c", kind: "milestone", year: "May 1629", label: "Richard Ingersoll", sub: "2nd Mayflower · Earliest Arrival", stopIdx: 3 },
-    { id: "n_mackworth",  x: 1675, y: 630, r: 11, color: "#2c528c", kind: "milestone", year: "c. 1630", label: "Arthur Mackworth", sub: "Falmouth / Mackworth Is., ME", stopIdx: 6 },
-    { id: "n_elderwhite", x: 690,  y: 660, r: 14, color: "#b87d1e", kind: "milestone", year: "1632–1636", label: "Elder John White", sub: "Hartford & The Charter Oak", stopIdx: 6 },
-    { id: "n_ri_founders",x: 1240, y: 680, r: 14, color: "#1f6f68", kind: "milestone", year: "1635–1643", label: "William Arnold & Surgeon Greene", sub: "Providence & Warwick (2× Ancestor)", stopIdx: 6 },
-    { id: "n_prescott_sr",x: 860,  y: 690, r: 11, color: "#a63a2b", kind: "milestone", year: "1640", label: "John Prescott", sub: "Lancaster, MA", stopIdx: 3 },
-    { id: "n_sheldon_me", x: 1925, y: 690, r: 11, color: "#9c3f6b", kind: "seed", year: "c. 1630–1664", label: "Sheldon & Scadlock", sub: "Biddeford, Maine → Salem", stopIdx: 7 },
-    { id: "n_johneaton",  x: 1030, y: 740, r: 11, color: "#9c5a22", kind: "milestone", year: "1639–40", label: "John Eaton Sr.", sub: "Salisbury & Haverhill", stopIdx: 3 },
+    { id: "n_mayflower2", x: 1570, y: 590, r: 14, color: "#2c528c", kind: "milestone", year: "Arr. May 1629", label: "Richard Ingersoll", sub: "2nd Mayflower · Earliest Arrival", stopIdx: 3 },
+    { id: "n_mackworth",  x: 1675, y: 630, r: 11, color: "#2c528c", kind: "milestone", year: "c. 1598–1658", label: "Arthur Mackworth", sub: "Falmouth / Mackworth Is., ME", stopIdx: 6 },
+    { id: "n_elderwhite", x: 690,  y: 660, r: 14, color: "#b87d1e", kind: "milestone", year: "c. 1590–1683", label: "Elder John White", sub: "Hartford & The Charter Oak", stopIdx: 6 },
+    { id: "n_ri_founders",x: 1240, y: 680, r: 14, color: "#1f6f68", kind: "milestone", year: "Founders · 1635–1643", label: "William Arnold & Surgeon Greene", sub: "Providence & Warwick (2× Ancestor)", stopIdx: 6 },
+    { id: "n_prescott_sr",x: 860,  y: 690, r: 11, color: "#a63a2b", kind: "milestone", year: "c. 1604–1681", label: "John Prescott", sub: "Arr. 1640 · Lancaster, MA", stopIdx: 3 },
+    { id: "n_sheldon_me", x: 1925, y: 690, r: 11, color: "#9c3f6b", kind: "seed", year: "ME → Salem · 1630–64", label: "Sheldon & Scadlock", sub: "Biddeford, Maine → Salem", stopIdx: 7 },
+    { id: "n_johneaton",  x: 1030, y: 740, r: 11, color: "#9c5a22", kind: "milestone", year: "1590–1668", label: "John Eaton Sr.", sub: "Arr. 1639–40 · Salisbury & Haverhill", stopIdx: 3 },
 
     // COLONIAL BRAIDS, SALEM & FRONTIER WARS (1680–1756)
     { id: "n_jonas",      x: 860,  y: 960, r: 13, color: "#a63a2b", kind: "braid", year: "1648–1723", label: "Capt. Jonas Prescott", sub: "3× Direct Ancestor · Groton, MA", stopIdx: 9 },
-    { id: "n_payzant_caen", x: 1475, y: 1130, r: 11, color: "#2b5d82", kind: "seed", year: "1632–1753", label: "Paisant & Noget", sub: "Caen, Normandy → Jersey", stopIdx: 8 },
-    { id: "n_jabez",      x: 1240, y: 1140,r: 13, color: "#1f6f68", kind: "milestone", year: "1695", label: "Jabez Greene Sr. & Mary Barton", sub: "Warwick, RI", stopIdx: 9 },
-    { id: "n_dane",       x: 1785, y: 1160,r: 14, color: "#6b3f7d", kind: "milestone", year: "1692", label: "Rev. Francis Dane", sub: "Andover Hero · Fought Witch Trials", stopIdx: 7 },
-    { id: "n_ephraim",    x: 1925, y: 1160,r: 12, color: "#9c3f6b", kind: "milestone", year: "1692", label: "Ephraim Sheldon Sr.", sub: "Salem Village", stopIdx: 7 },
-    { id: "n_longley",    x: 870,  y: 1260,r: 14, color: "#a63a2b", kind: "milestone", year: "27 Jul 1694", label: "Deacon John Longley", sub: "Groton Raid · Captive 4–5 yrs", stopIdx: 8 },
-    { id: "n_deborah_e",  x: 970,  y: 1500,r: 12, color: "#b87d1e", kind: "confluence", year: "1751", label: "David Eaton + Deborah White", sub: "Connecticut → Nova Scotia", stopIdx: 2 },
-    { id: "n_payzant",    x: 1330, y: 1620,r: 14, color: "#2b5d82", kind: "milestone", year: "1756", label: "Payzant Captivity", sub: "Covey's Is. → Quebec Birth", stopIdx: 8 },
-    { id: "n_ruth_origins", x: 2080, y: 1620, r: 12, color: "#2b6e49", kind: "seed", year: "1775–1867", label: "Edinburgh, Cornwall & Co. Down", sub: "Thomson · Pooley · Stewart · Whigham", stopIdx: 13 },
+    { id: "n_payzant_caen", x: 1475, y: 1130, r: 11, color: "#2b5d82", kind: "seed", year: "1632–1753 · Caen → Jersey", label: "Paisant & Noget", sub: "Caen, Normandy → Jersey", stopIdx: 8 },
+    { id: "n_jabez",      x: 1240, y: 1140,r: 13, color: "#1f6f68", kind: "milestone", year: "m. 1698", label: "Jabez Greene Sr. & Mary Barton", sub: "Warwick, RI", stopIdx: 9 },
+    { id: "n_dane",       x: 1785, y: 1160,r: 14, color: "#6b3f7d", kind: "milestone", year: "1615–1697", label: "Rev. Francis Dane", sub: "Andover Hero · Fought Witch Trials", stopIdx: 7 },
+    { id: "n_ephraim",    x: 1925, y: 1160,r: 12, color: "#9c3f6b", kind: "milestone", year: "1670–1737", label: "Ephraim Sheldon Sr.", sub: "Salem Village", stopIdx: 7 },
+    { id: "n_longley",    x: 870,  y: 1260,r: 14, color: "#a63a2b", kind: "milestone", year: "Raid · 1694", label: "Deacon John Longley", sub: "Groton Raid · Captive 4–5 yrs", stopIdx: 8 },
+    { id: "n_deborah_e",  x: 970,  y: 1500,r: 12, color: "#b87d1e", kind: "confluence", year: "m. 1751", label: "David Eaton + Deborah White", sub: "Connecticut → Nova Scotia", stopIdx: 2 },
+    { id: "n_ruth_origins", x: 2080, y: 1575, r: 12, color: "#2b6e49", kind: "seed", year: "Roots · 1775–1867", label: "Edinburgh, Cornwall & Co. Down", sub: "Thomson · Pooley · Stewart · Whigham", stopIdx: 13 },
 
-    // REVOLUTION & NOVA SCOTIA DELTA (1775–1880)
-    { id: "n_lurvey",     x: 1570, y: 1670,r: 15, color: "#2c528c", kind: "war", year: "8 Aug 1775", label: "Peter Lurvey", sub: "Rev. War Hero · HMS Falcon", stopIdx: 9 },
-    { id: "n_salem_merge",x: 1845, y: 1780,r: 12, color: "#6b3f7d", kind: "confluence", year: "c. 1785", label: "Dane + Sheldon Merge", sub: "Amos Sheldon m. Mary Phelps", stopIdx: 7 },
-    { id: "n_ns_delta",   x: 1040, y: 1850,r: 18, color: "#a86b1e", kind: "delta", year: "1760–1880", label: "Nova Scotia Hub", sub: "6 Lines Converge in Kings County", stopIdx: 2 },
-    { id: "n_joseph",     x: 1715, y: 1860,r: 10, color: "#6b3f7d", kind: "open", year: "c. 1795", label: "Joseph Eaton ?", sub: "Londonderry NH · Open pre-1795", stopIdx: 1 },
+    // REVOLUTION & NOVA SCOTIA HUB (1756–1880)
+    { id: "n_lurvey",     x: 1570, y: 1670,r: 15, color: "#2c528c", kind: "war", year: "1739–1775", label: "Peter Lurvey", sub: "KIA 8 Aug 1775 · HMS Falcon", stopIdx: 9 },
+    { id: "n_payzant",    x: 1310, y: 1730,r: 14, color: "#2b5d82", kind: "milestone", year: "Captivity · 1756", label: "Payzant Captivity", sub: "Covey's Is. → Quebec Birth", stopIdx: 8 },
+    { id: "n_salem_merge",x: 1845, y: 1780,r: 12, color: "#6b3f7d", kind: "confluence", year: "m. c. 1810", label: "Dane + Sheldon Merge", sub: "Amos Sheldon m. Mary Phelps", stopIdx: 7 },
+    { id: "n_ns_delta",   x: 1040, y: 1850,r: 18, color: "#a86b1e", kind: "delta", year: "Hub · 1760–1880", label: "Nova Scotia Hub", sub: "6 Lines Converge in Kings County", stopIdx: 2 },
+    { id: "n_joseph",     x: 1715, y: 1860,r: 10, color: "#6b3f7d", kind: "open", year: "b. c. 1795", label: "Joseph Eaton ?", sub: "Londonderry NH · Open pre-1795", stopIdx: 1 },
 
     // CIVIL WAR, NEWBURYPORT & BROOKLINE (1848–1952)
-    { id: "n_civilwar",   x: 1720, y: 2200,r: 16, color: "#6b3f7d", kind: "war", year: "1864–1923", label: "James Henry Eaton", sub: "Civil War Union Heavy Artillery", stopIdx: 11 },
-    { id: "n_hoyt_brown", x: 1260, y: 2370,r: 14, color: "#a86b1e", kind: "confluence", year: "1896", label: "Frank Hoyt & Fannie Brown", sub: "Newburyport Drugstore & Malcolm Hoyt Dr.", stopIdx: 12 },
-    { id: "n_ruth_celtic",x: 2030, y: 2340,r: 13, color: "#2b6e49", kind: "milestone", year: "1775–1921", label: "McDonald & Stewart", sub: "Edinburgh · London · Cornwall · Co. Down", stopIdx: 13 },
-    { id: "n_ruth_open",  x: 2180, y: 2560,r: 11, color: "#b87d1e", kind: "open", year: "1927 ?", label: "Open Birth Record", sub: "Open via MA Form R-109", stopIdx: 13 },
-    { id: "n_1925",       x: 1410, y: 2640,r: 13, color: "#8f5414", kind: "confluence", year: "1925", label: "Clifton T. Eaton + Ruth Hoyt", sub: "Pink Chrysanthemum Wedding", stopIdx: 12 },
-    { id: "n_wink_ruth",  x: 1540, y: 2845,r: 17, color: "#8f5414", kind: "confluence", year: "1928–2015", label: "Clif Eaton & Ruth McDonald", sub: "Brookline · Newburyport · West Falmouth", stopIdx: 0 },
+    { id: "n_civilwar",   x: 1720, y: 2200,r: 16, color: "#6b3f7d", kind: "war", year: "1848–1923", label: "James Henry Eaton", sub: "Civil War Union Heavy Artillery", stopIdx: 11 },
+    { id: "n_hoyt_brown", x: 1260, y: 2370,r: 14, color: "#a86b1e", kind: "confluence", year: "m. 1896", label: "Frank Hoyt & Fannie Brown", sub: "Newburyport Drugstore & Malcolm Hoyt Dr.", stopIdx: 12 },
+    { id: "n_ruth_celtic",x: 2030, y: 2340,r: 13, color: "#2b6e49", kind: "milestone", year: "m. 1921", label: "McDonald & Stewart", sub: "Edinburgh · London · Cornwall · Co. Down", stopIdx: 13 },
+    { id: "n_ruth_open",  x: 2180, y: 2560,r: 11, color: "#b87d1e", kind: "open", year: "Open · 1927", label: "Open Birth Record", sub: "Open via MA Form R-109", stopIdx: 13 },
+    { id: "n_1925",       x: 1410, y: 2640,r: 13, color: "#8f5414", kind: "confluence", year: "m. 1925", label: "Clifton T. Eaton + Ruth Hoyt", sub: "Pink Chrysanthemum Wedding", stopIdx: 12 },
+    { id: "n_wink_ruth",  x: 1540, y: 2845,r: 17, color: "#8f5414", kind: "confluence", year: "m. 1952", label: "Clif Eaton & Ruth McDonald", sub: "Brookline · Newburyport · West Falmouth", stopIdx: 0 },
     { id: "n_sisters",    x: 1540, y: 3030,r: 22, color: "#8f5414", kind: "home", year: "Starting Point", label: "The Eaton Sisters", sub: "Four Daughters of Clif & Ruth", stopIdx: 0 },
 
-    // FAMOUS SIDE-FORK TERMINALS (Act II American History Descent!)
+    // FAMOUS SIDE-FORK TERMINALS (Act II American History Descent)
     { id: "f_dickinson",  x: 330,  y: 740,  r: 15, color: "#9c6814", kind: "fork", year: "1830–1886", label: "Emily Dickinson", sub: "Eaton sisters' 8th Cousin 3× Removed", stopIdx: 10 },
     { id: "f_arnold",     x: 1420, y: 880,  r: 15, color: "#9e2431", kind: "fork", year: "1741–1801", label: "Benedict Arnold", sub: "Eaton sisters' 3rd Cousin 8× Removed", stopIdx: 9 },
     { id: "f_prescott",   x: 340,  y: 1160, r: 15, color: "#a63a2b", kind: "fork", year: "1726–1795", label: "Col. William Prescott", sub: "Eaton sisters' Triple Cousin · Bunker Hill", stopIdx: 9 },
     { id: "f_greene",     x: 1420, y: 1340, r: 15, color: "#1f6f68", kind: "fork", year: "1742–1786", label: "Maj. Gen. Nathanael Greene", sub: "Eaton sisters' 1st Cousin 7× Removed", stopIdx: 9 },
-    { id: "f_susannah",   x: 2220, y: 1340, r: 15, color: "#9e2431", kind: "fork", year: "1692",      label: "Susannah Sheldon", sub: "Eaton sisters' 8× Great-Aunt · Salem", stopIdx: 7 },
-    { id: "f_lydia",      x: 350,  y: 1510, r: 15, color: "#a63a2b", kind: "fork", year: "1674–1758", label: "Sister Lydia Longley", sub: "Eaton sisters' 7× Great-Aunt · Nun", stopIdx: 8 },
-    { id: "f_pugwash",    x: 360,  y: 2060, r: 16, color: "#9c6218", kind: "fork", year: "1957 / 1995", label: "Cyrus S. Eaton & Pugwash", sub: "Eaton sisters' 4th Cousin 2× Removed", stopIdx: 15 }
+    { id: "f_susannah",   x: 2220, y: 1340, r: 15, color: "#9e2431", kind: "fork", year: "c. 1674–1697", label: "Susannah Sheldon", sub: "Eaton sisters' 8× Great-Grand-Aunt · Salem", stopIdx: 7 },
+    { id: "f_lydia",      x: 350,  y: 1415, r: 15, color: "#a63a2b", kind: "fork", year: "1674–1758", label: "Sister Lydia Longley", sub: "Eaton sisters' 7× Great-Grand-Aunt · Nun", stopIdx: 8 },
+    { id: "f_pugwash",    x: 360,  y: 2060, r: 16, color: "#9c6218", kind: "fork", year: "Pugwash · 1957 / 1995", label: "Cyrus S. Eaton & Pugwash", sub: "Eaton sisters' 4th Cousin 2× Removed", stopIdx: 15 }
   ],
 
-  // Synced antique North Atlantic mini-map pin locations (1000x562 image space)
+  // Synced antique North Atlantic mini-map pin locations (1000x562 image space, verified against coastlines)
   geoPins: {
-    capecod:    { x: 124, y: 352, label: "Brookline, Newburyport & West Falmouth" },
-    derry:      { x: 120, y: 326, label: "Derry, NH · Haverhill & Newburyport" },
-    gloucester: { x: 126, y: 328, label: "Gloucester Harbor, Massachusetts" },
+    capecod:    { x: 124, y: 352, label: "Brookline & West Falmouth" },
+    derry:      { x: 108, y: 326, label: "Derry, NH & Newburyport" },
+    gloucester: { x: 118, y: 332, label: "Gloucester, MA (1775)" },
     novascotia: { x: 246, y: 248, label: "Kings County, Nova Scotia" },
     quebec:     { x: 84,  y: 214, label: "Quebec City & Montreal" },
-    salem:      { x: 118, y: 326, label: "Salem, Andover & Groton, MA" },
-    hartford:   { x: 82,  y: 366, label: "Hartford, Providence & Falmouth, ME" },
-    england:    { x: 866, y: 312, label: "Tudor England (Yorkshire → London)" },
-    atlantic:   { x: 500, y: 300, label: "500-Year Transatlantic Family Tree" },
-    amherst:    { x: 96,  y: 344, label: "Hadley & Amherst, Massachusetts" },
-    westpoint:  { x: 74,  y: 378, label: "Norwich, CT → West Point, NY" },
-    bunkerhill: { x: 120, y: 338, label: "Bunker Hill (Charlestown, MA)" },
-    warwick:    { x: 102, y: 364, label: "Warwick, RI → Southern Campaign" },
+    salem:      { x: 113, y: 334, label: "Salem, Andover & Groton" },
+    hartford:   { x: 82,  y: 355, label: "Hartford, RI & Falmouth, ME" },
+    england:    { x: 866, y: 312, label: "Tudor & Stuart England" },
+    atlantic:   { x: 500, y: 300, label: "500-Year Transatlantic Tree" },
+    amherst:    { x: 96,  y: 344, label: "Hadley & Amherst, MA" },
+    westpoint:  { x: 56,  y: 362, label: "Norwich, CT → West Point" },
+    bunkerhill: { x: 113, y: 340, label: "Bunker Hill, Boston, MA" },
+    warwick:    { x: 102, y: 364, label: "Warwick, RI → South" },
     pugwash:    { x: 262, y: 238, label: "Pugwash, Nova Scotia (1957)" }
   },
 
@@ -503,12 +503,12 @@ window.EATON_WATERSHED = {
       phase: "Part 1 · Going Back ↑",
       dir: "start",
       num: "01",
-      era: "Present ← 1928",
+      era: "Present ← 1927",
       title: "Start Here: The Eaton Sisters",
       subtitle: "Tracing Five Centuries Upward from Clif & Ruth’s Four Daughters",
       conf: "primary",
-      camera: { x: 1610, y: 2875, zoom: 0.88 },
-      focusNodes: ["n_sisters", "n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
+      camera: { x: 1640, y: 2875, zoom: 0.85 },
+      focusNodes: ["n_sisters", "n_wink_ruth"],
       focusStreams: ["eaton_sisters", "clif_final", "ruth_adoptive", "ruth_bio_open"],
       geo: "capecod",
       story: [
@@ -530,7 +530,7 @@ window.EATON_WATERSHED = {
       title: "Derry, NH & Newburyport",
       subtitle: "Clif’s Paternal Eatons & Maternal Hoyts",
       conf: "primary",
-      camera: { x: 1520, y: 2360, zoom: 0.96 },
+      camera: { x: 1520, y: 2260, zoom: 0.78 },
       focusNodes: ["n_civilwar", "n_hoyt_brown", "n_1925", "n_joseph"],
       focusStreams: ["paternal_eaton", "ns_main", "hoyt", "joseph_eaton"],
       geo: "derry",
@@ -559,7 +559,7 @@ window.EATON_WATERSHED = {
       geo: "novascotia",
       story: [
         "Tracing Fannie Kate Brown back across the Bay of Fundy leads to the main crossroads in this tree: <strong>Kings County, Nova Scotia</strong>.",
-        "Between 1753 and 1761, six separate branches—<strong>Eaton</strong>, <strong>White</strong>, <strong>Greene</strong>, <strong>Arnold</strong>, <strong>Prescott/Longley</strong>, and French Huguenot <strong>Payzant</strong>—all settled within 15 miles of each other in Canning, Kingsport, Cornwallis, and Horton before their descendants moved back south to Massachusetts in the late 1800s."
+        "Between 1753 and 1761, six separate branches—<strong>Eaton</strong>, <strong>White</strong>, <strong>Greene</strong>, <strong>Arnold</strong>, <strong>Prescott/Longley</strong>, and French Huguenot <strong>Payzant</strong> (who first settled Lunenburg County in 1753 before joining the others after 1760)—converged within 15 miles of each other in Canning, Kingsport, Cornwallis, and Horton before their descendants moved back south to Massachusetts in the late 1800s."
       ],
       historyLesson: {
         title: "Both Grandmothers Were Kings County Browns",
@@ -576,9 +576,9 @@ window.EATON_WATERSHED = {
       title: "The First Arrivals in New England",
       subtitle: "Not the 1620 Mayflower—the 1629 Second Mayflower",
       conf: "verified",
-      camera: { x: 1180, y: 660, zoom: 0.88 },
-      focusNodes: ["n_mayflower2", "n_mackworth", "n_elderwhite", "n_ri_founders", "n_prescott_sr", "n_johneaton"],
-      focusStreams: ["white", "prescott", "eaton_ns", "ri", "greene_b2", "hoyt", "mackworth"],
+      camera: { x: 1190, y: 580, zoom: 0.72 },
+      focusNodes: ["n_kimball", "n_mayflower2", "n_mackworth", "n_elderwhite", "n_ri_founders", "n_prescott_sr", "n_johneaton"],
+      focusStreams: ["white", "prescott", "eaton_ns", "kimball", "ri", "greene_b2", "hoyt", "mackworth"],
       geo: "hartford",
       story: [
         "Most of Clif’s colonial ancestors arrived in an 11-year window between <strong>1629 and 1640</strong> during the Puritan Great Migration.",
@@ -595,13 +595,13 @@ window.EATON_WATERSHED = {
       phase: "Part 1 · Oldest Roots ★",
       dir: "summit",
       num: "05",
-      era: "1504 – 1628",
+      era: "1504 – 1636",
       title: "Before America: Tudor & Stuart England",
-      subtitle: "The Family’s Oldest Documented Ancestors (1504–1608)",
+      subtitle: "The Family’s Oldest Documented Ancestors (1504–1636)",
       conf: "verified",
-      camera: { x: 1120, y: 270, zoom: 0.78 },
-      focusNodes: ["n_gawkroger", "n_eaton_eng", "n_somerset", "n_white_eng", "n_ingersoll_eng", "n_london"],
-      focusStreams: ["white", "prescott", "eaton_ns", "kimball", "ri", "london", "hoyt"],
+      camera: { x: 1180, y: 290, zoom: 0.65 },
+      focusNodes: ["n_gawkroger", "n_eaton_eng", "n_somerset", "n_white_eng", "n_ingersoll_eng", "n_dane_eng", "n_london"],
+      focusStreams: ["white", "prescott", "eaton_ns", "kimball", "ri", "london", "hoyt", "dane"],
       geo: "england",
       story: [
         "At the top of the chart are the family’s oldest documented ancestors, living in England before any English colony existed in North America.",
@@ -654,7 +654,7 @@ window.EATON_WATERSHED = {
       focusStreams: ["white", "ri", "london", "mackworth", "prescott", "eaton_ns"],
       geo: "hartford",
       story: [
-        "Early New England quickly split into rival colonies, and direct ancestors were among the earliest settlers of six towns across three of them.",
+        "Early New England quickly split into rival colonies, and direct ancestors were among the earliest settlers of five towns across four colonial provinces.",
         "Before moving to Connecticut, <strong>Elder John White</strong> lived in Cambridge (1632–36) on Cow-Yard Row—the very ground where Harvard built Gore Hall and later <strong>Widener Library</strong>. In <strong>1636</strong> he walked with Rev. Thomas Hooker to settle <strong>Hartford</strong> (his name is carved on the <strong>Founders Monument</strong>, and his house stood next to the <strong>Charter Oak</strong>). That same year, <strong>William Arnold</strong> joined Roger Williams in <strong>Providence</strong>; <strong>Samuel Gorton</strong> & <strong>Surgeon John Greene</strong> settled <strong>Warwick</strong> (1643); and <strong>Arthur Mackworth</strong> built a frontier outpost on Casco Bay in <strong>Falmouth, Maine</strong> (c. 1630—distinct from Clif’s West Falmouth on Cape Cod)."
       ],
       historyLesson: {
@@ -668,17 +668,17 @@ window.EATON_WATERSHED = {
       phase: "Part 2 · Salem Witch Trials",
       dir: "fork",
       num: "08",
-      era: "1692 → c. 1785",
+      era: "1692 → c. 1810",
       title: "The Salem Witch Trials: Both Sides of 1692",
       subtitle: "Rev. Francis Dane in Andover vs. Susannah Sheldon in Salem Village",
       conf: "verified",
-      camera: { x: 1990, y: 1280, zoom: 0.92 },
-      focusNodes: ["n_dane", "n_ephraim", "f_susannah", "n_salem_merge"],
+      camera: { x: 1960, y: 1320, zoom: 0.66 },
+      focusNodes: ["n_sheldon_me", "n_dane", "n_ephraim", "f_susannah", "n_salem_merge"],
       focusStreams: ["dane", "sheldon", "fork_susannah"],
       geo: "salem",
       story: [
         "In 1692, witchcraft accusations led to 20 executions in Massachusetts—and two branches of Clif’s tree ended up on opposite sides.",
-        "In Andover, 77-year-old minister <strong>Rev. Francis Dane</strong> (the Eaton sisters’ 9× great-grandfather) publicly challenged the court’s use of ‘spectral evidence’ even while ~28 of his own relatives were accused (his daughter Abigail Faulkner was sentenced to hang, spared because she was pregnant). On the right branch, direct ancestor <strong>Ephraim Sheldon Sr.</strong>’s 18-year-old sister <strong>Susannah Sheldon</strong> (<strong>the Eaton sisters’ 8× great-aunt</strong>) filed 24+ depositions as an accuser—including against <strong>John Proctor</strong> of <em>The Crucible</em> (the Eaton sisters’ probable 8× great-uncle)—though neighbor Robert Moulton Jr. caught her in contradictions on 29 June 1692. Four generations later, the Dane and Sheldon lines married into each other."
+        "In Andover, 77-year-old minister <strong>Rev. Francis Dane</strong> (the Eaton sisters’ 9× great-grandfather) publicly challenged the court’s use of ‘spectral evidence’ even while ~28 of his own relatives were accused (his daughter Abigail Faulkner was sentenced to hang, spared because she was pregnant). On the right branch, direct ancestor <strong>Ephraim Sheldon Sr.</strong>’s 18-year-old sister <strong>Susannah Sheldon</strong> (<strong>the Eaton sisters’ 8× great-grand-aunt</strong>) filed 24+ depositions as an accuser—including against <strong>John Proctor</strong> of <em>The Crucible</em> (the Eaton sisters’ probable 8× great-grand-uncle)—though neighbor Robert Moulton Jr. caught her in contradictions on 29 June 1692. Four generations later, the Dane and Sheldon lines married into each other."
       ],
       historyLesson: {
         title: "American History · What Fueled 1692",
@@ -695,13 +695,13 @@ window.EATON_WATERSHED = {
       title: "Anglo-French Frontier Wars: Groton, Quebec & Acadia",
       subtitle: "King William’s War (1694) & Seven Years’ War (1756)",
       conf: "verified",
-      camera: { x: 860, y: 1470, zoom: 0.80 },
+      camera: { x: 920, y: 1470, zoom: 0.66 },
       focusNodes: ["n_longley", "f_lydia", "n_payzant_caen", "n_payzant", "n_ns_delta"],
       focusStreams: ["prescott", "fork_lydia", "payzant", "ns_main"],
       geo: "quebec",
       story: [
         "Between 1689 and 1763, Britain and France fought four wars for North America. Along the frontier, French-allied raiders struck British settlements and marched captives north to New France for adoption or ransom.",
-        "In the <strong>1694 Groton Raid</strong> (King William’s War), Abenaki raiders killed 12-year-old <strong>Deacon John Longley</strong>’s (the Eaton sisters’ 7× great-grandfather’s) parents and five siblings; John spent 4–5 years living with the Abenaki before returning, while his sister <strong>Lydia Longley</strong> (<strong>the Eaton sisters’ 7× great-aunt</strong>) converted in Montreal and became <strong>“The First American Nun.”</strong>",
+        "In the <strong>1694 Groton Raid</strong> (King William’s War), Abenaki raiders killed 12-year-old <strong>Deacon John Longley</strong>’s (the Eaton sisters’ 7× great-grandfather’s) parents and five siblings; John spent 4–5 years living with the Abenaki before returning, while his sister <strong>Lydia Longley</strong> (<strong>the Eaton sisters’ 7× great-grand-aunt</strong>) converted in Montreal and became <strong>“The First American Nun.”</strong>",
         "Sixty-two years later during the <strong>Seven Years’ War (1756)</strong>, French Huguenot cloth merchant <strong>Louis Payzant</strong> (the Eaton sisters’ direct 6× great-grandfather, who had fled Caen, Normandy via Jersey to Lunenburg, Nova Scotia in 1753) was killed in a May 8 raid on his homestead on <strong>Covey’s Island</strong> in Mahone Bay. Raiders took his one-month-pregnant wife <strong>Marie Anne Noget</strong> and their four young children north as British prisoners of war to <strong>Quebec City</strong>. There, in captivity, Marie Anne gave birth to the Eaton sisters’ 5× great-grandmother <strong>Louise Catherine “Lisette” Payzant</strong> on <strong>26 December 1756</strong> (baptized the next day at Notre-Dame de Québec). After British troops captured Quebec in <strong>1759</strong>, Marie Anne and all five children were freed and returned to Nova Scotia in <strong>1760</strong>—an ordeal later recounted in Linda G. Layton’s <em>A Passion for Survival</em>."
       ],
       historyLesson: {
@@ -719,13 +719,13 @@ window.EATON_WATERSHED = {
       title: "The War of Independence: Patriots, Generals & A Traitor",
       subtitle: "Gloucester Harbor, Bunker Hill, Yorktown & West Point",
       conf: "verified",
-      camera: { x: 1120, y: 1260, zoom: 0.68 },
+      camera: { x: 990, y: 1270, zoom: 0.58 },
       focusNodes: ["n_lurvey", "f_prescott", "f_greene", "f_arnold", "n_jonas", "n_jabez"],
       focusStreams: ["hoyt", "fork_prescott", "fork_greene", "fork_arnold", "ri", "prescott"],
       geo: "gloucester",
       story: [
         "The Eaton family tree intersects four distinct chapters of the <strong>American Revolution</strong>—one direct combat casualty and three famous commanders.",
-        "On <strong>8 August 1775</strong>, direct ancestor <strong>Peter Lurvey</strong> (the Eaton sisters’ 5× great-grandfather) grabbed his musket when the British sloop <strong>HMS <em>Falcon</em></strong> attacked Gloucester Harbor and was killed helping repel the landing party (DAR <code>#A072444</code>). Branching off nearby are <strong>Col. William Prescott</strong> (<strong>the Eaton sisters’ triple cousin</strong>—1st cousin 6×–7× removed via Capt. Jonas Prescott, commander at <strong>Bunker Hill</strong>), <strong>Maj. Gen. Nathanael Greene</strong> (<strong>the Eaton sisters’ 1st cousin 7× removed</strong> via Warwick’s Jabez Greene Sr. & Mary Barton, Washington’s chief strategist in the South), and <strong>Benedict Arnold</strong> (<strong>the Eaton sisters’ 3rd cousin 8× removed</strong>—not a direct ancestor)."
+        "On <strong>8 August 1775</strong>, direct ancestor <strong>Peter Lurvey</strong> (the Eaton sisters’ 5× great-grandfather) grabbed his musket when the British sloop <strong>HMS <em>Falcon</em></strong> attacked Gloucester Harbor and was killed helping repel the landing party (DAR <code>#A072444</code>). Branching off nearby are <strong>Col. William Prescott</strong> (<strong>the Eaton sisters’ triple cousin</strong>—1st cousin 8× removed three ways via Capt. Jonas Prescott, commander at <strong>Bunker Hill</strong>), <strong>Maj. Gen. Nathanael Greene</strong> (<strong>the Eaton sisters’ 1st cousin 7× removed</strong> via Warwick’s Jabez Greene Sr. & Mary Barton, Washington’s chief strategist in the South), and <strong>Benedict Arnold</strong> (<strong>the Eaton sisters’ 3rd cousin 8× removed</strong>—not a direct ancestor)."
       ],
       historyLesson: {
         title: "American History · 1775 to Yorktown",
@@ -811,8 +811,8 @@ window.EATON_WATERSHED = {
       title: "Brookline, Ireland, Scotland & Cornwall: McDonald & Stewart",
       subtitle: "Ruth Leslie McDonald’s Adoptive Heritage & Open 1927 Chapter",
       conf: "primary",
-      camera: { x: 2050, y: 2480, zoom: 0.92 },
-      focusNodes: ["n_ruth_celtic", "n_ruth_open"],
+      camera: { x: 2050, y: 2150, zoom: 0.64 },
+      focusNodes: ["n_ruth_origins", "n_ruth_celtic", "n_ruth_open"],
       focusStreams: ["ruth_adoptive", "ruth_bio_open"],
       geo: "capecod",
       story: [
@@ -840,7 +840,7 @@ window.EATON_WATERSHED = {
       geo: "derry",
       story: [
         "In spring 1945, 17-year-old <strong>Clif “Wink” Eaton</strong> batted <strong>.438</strong> for Newburyport High’s championship baseball team, filed game stories for the <em>Daily News</em>, and was voted <em>“Has Done Most for School”</em> (Boys) in the Class of ’45 senior superlatives (<em>Newburyport Daily News</em>, 19 June 1945, p. 1).",
-        "Weeks after graduating in June 1945, he swore into the <strong>U.S. Coast Guard</strong> at 29 India Street, Boston—appearing in the newspaper portrait below just two weeks before Hiroshima and V-J Day (<em>“duty which will eventually bring the invading forces to the doorsteps of Tokio”</em>), before heading to Yale."
+        "Weeks after graduating in June 1945, he swore into the <strong>U.S. Coast Guard</strong> at 29 India Street, Boston—appearing in the newspaper portrait below days before Hiroshima and two weeks before V-J Day (<em>“duty which will eventually bring the invading forces to the doorsteps of Tokio”</em>), before heading to Yale."
       ],
       historyLesson: {
         title: "American History · The GI Bill & Postwar Colleges",
@@ -882,12 +882,12 @@ window.EATON_WATERSHED = {
       title: "Back Home: The Eaton Sisters — Explore Any Branch",
       subtitle: "Drag, Zoom, Click Any Medallion, or Open All 32 Primary Plates",
       conf: "primary",
-      camera: { x: 1580, y: 2895, zoom: 0.88 },
-      focusNodes: ["n_sisters", "n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
+      camera: { x: 1640, y: 2875, zoom: 0.85 },
+      focusNodes: ["n_sisters", "n_wink_ruth"],
       focusStreams: ["eaton_sisters", "clif_final", "ruth_adoptive", "ruth_bio_open"],
       geo: "capecod",
       story: [
-        "From 1504 Yorkshire to Hartford, Salem, Gloucester Harbor, Bunker Hill, Union heavy artillery, WWII Coast Guard service, Gillette’s Trac II, and the Pugwash Conferences—that’s the documented story flowing down through <strong>Clif & Ruth</strong> to <strong>the Eaton sisters</strong>.",
+        "From 1504 Yorkshire to Hartford, Salem, Gloucester Harbor, Bunker Hill, Union heavy artillery, WWII Coast Guard service, Gillette’s Trac II, and the Pugwash Conferences—that’s the documented story leading down through <strong>Clif & Ruth</strong> to <strong>the Eaton sisters</strong>.",
         "From here you can drag and zoom anywhere on the chart, click any medallion for its quick bio, or open <strong>Vault &amp; 32 Plates</strong> to inspect every original clipping, portrait, census, monument photo, and colonial book page."
       ],
       historyLesson: {
@@ -901,87 +901,87 @@ window.EATON_WATERSHED = {
   // Dedicated person/waypoint spotlight cards shown immediately whenever you click ANY medallion on the map
   // All relationships consistently measured from the Eaton sisters (Clif & Ruth's daughters)!
   nodeDetails: {
-    n_gawkroger:     { relation: "The Eaton sisters' 11× & 12× great-grandfather", conf: "verified", text: "Born c. 1504–1508 in Sowerby, West Yorkshire—the family's earliest documented ancestor anywhere. Great-granddaughter Mary Gawkroger married John Prescott at Halifax Parish Church in 1629." },
-    n_eaton_eng:     { relation: "The Eaton sisters' 11× great-grandparents", conf: "verified", text: "Thomas Eaton & Isabel Baker (~1535) of Rowington, Warwickshire—just 10 miles from Shakespeare's Stratford. Grandparents of 1639–40 immigrant John Eaton Sr." },
+    n_gawkroger:     { relation: "The Eaton sisters' 12× great-grandfather (three times)", conf: "verified", text: "Born c. 1504–1508 (bur. 18 Oct 1570) in Sowerby, West Yorkshire—the family's earliest documented ancestor anywhere. Great-granddaughter Mary Gawkroger married John Prescott at Halifax Parish Church in 1629." },
+    n_eaton_eng:     { relation: "The Eaton sisters' 11× great-grandparents", conf: "verified", text: "Thomas Eaton (c. 1535–1571) & Isabel Baker of Rowington, Warwickshire—just 10 miles from Shakespeare's Stratford. Grandparents of 1639–40 immigrant John Eaton Sr." },
     n_somerset:      { relation: "The Eaton sisters' 11×+ great-grandparents", conf: "verified", text: "Ilchester tailor Nicholas Arnold & Alice Gulley (parents of Providence pioneer William Arnold) and Robert Greene of Bowridge Hill, Dorset (1543 Henry VIII Subsidy Roll)." },
     n_white_eng:     { relation: "The Eaton sisters' 10× great-grandparents", conf: "verified", text: "Married 24 June 1585 in Shalford, Essex. Parents of Hartford pioneer Elder John White—and gateway ancestors shared with poet Emily Dickinson and Presidents U.S. Grant, Grover Cleveland & Gerald Ford." },
-    n_ingersoll_eng: { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Baptized 1587 in Edworth, Bedfordshire; daughter Joanna baptized 1624/5 in Sutton before the family sailed to Salem in May 1629." },
+    n_ingersoll_eng: { relation: "The Eaton sisters' 10× great-grandfather", conf: "verified", text: "Baptized 10 March 1587 in Edworth, Bedfordshire (d. July 1644, Salem); daughter Joanna baptized 1624/5 in Sutton before the family sailed to Salem in May 1629." },
     n_london:        { relation: "The Eaton sisters' 9× great-grandmother", conf: "verified", text: "Baptized 12 March 1608/9 at St. Lawrence Jewry in the City of London—right beside the Guildhall! Married Warwick pioneer Samuel Gorton in 1628." },
-    n_kimball:       { relation: "The Eaton sisters' 9× great-grandparents", conf: "verified", text: "Richard Kimball & Ursula Scott of Rattlesden, Suffolk sailed April 1634 aboard the Elizabeth from Ipswich, England to Watertown and Ipswich, MA—ancestors of Nova Scotia Planter David Eaton via Rachel Kimball." },
-    n_mayflower2:    { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "The family's earliest verified American arrival! Landed at Salem on 15 May 1629 aboard the second ship named the Mayflower (Higginson Fleet)—just nine years after the 1620 Pilgrims." },
+    n_kimball:       { relation: "The Eaton sisters' 9× great-grandparents", conf: "verified", text: "Richard Kimball (c. 1595–1675) & Ursula Scott of Rattlesden, Suffolk sailed April 1634 aboard the Elizabeth from Ipswich, England to Watertown and Ipswich, MA—ancestors of Nova Scotia Planter David Eaton via Rachel Kimball." },
+    n_mayflower2:    { relation: "The Eaton sisters' 10× great-grandfather", conf: "verified", text: "The family's earliest verified American arrival! Landed at Salem on 15 May 1629 aboard the second ship named the Mayflower (Higginson Fleet)—just nine years after the 1620 Pilgrims." },
     n_mackworth:     { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", plates: ["monMackworth"], text: "First English resident on the east bank of the Presumpscot River in Casco Bay (c. 1630–35)—what became Falmouth, Maine (a frontier trading outpost, distinct from Cape Cod's West Falmouth). Mackworth Island still bears his name." },
-    n_elderwhite:    { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", plates: ["monHartford", "monWidener", "monCharterOak"], text: "Sailed on the Lyon (Sep 1632). His first Cambridge homelot on Cow-Yard Row (1632–36) is where Harvard built Gore Hall and later Widener Library! In June 1636 he joined Rev. Thomas Hooker to settle Hartford—his name is carved on the Founders Monument and his house stood next to the Charter Oak." },
-    n_ri_founders:   { relation: "The Eaton sisters' 9× & 10× great-grandfathers", conf: "verified", text: "William Arnold (Providence, 1636—alongside Roger Williams!) and Surgeon John Greene (Warwick, 1643) arrived three weeks apart in June 1635. The Eaton sisters descend twice from Surgeon John Greene via sons James and Thomas." },
-    n_prescott_sr:   { relation: "The Eaton sisters' 8× & 9× great-grandfather", conf: "verified", text: "Blacksmith from Yorkshire/Lancashire who settled Lancaster, MA in the 1640s with wife Mary Gawkroger; grandfather of triple-ancestor Capt. Jonas Prescott." },
+    n_elderwhite:    { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", plates: ["monHartford", "monWidener", "monCharterOak"], text: "Elder John White (c. 1590–1683) sailed on the Lyon (Sep 1632). His first Cambridge homelot on Cow-Yard Row (1632–36) is where Harvard built Gore Hall and later Widener Library! In June 1636 he joined Rev. Thomas Hooker to settle Hartford—his name is carved on the Founders Monument and his house stood next to the Charter Oak." },
+    n_ri_founders:   { relation: "The Eaton sisters' 9× & 10× great-grandfathers", conf: "verified", text: "William Arnold (1587–1675, Providence, 1636—alongside Roger Williams!) and Surgeon John Greene (Warwick, 1643) arrived three weeks apart in June 1635. The Eaton sisters descend twice from Surgeon John Greene via sons James and Thomas." },
+    n_prescott_sr:   { relation: "The Eaton sisters' 9× great-grandfather (three times)", conf: "verified", text: "John Prescott (c. 1604–1681), blacksmith from Yorkshire/Lancashire who settled Lancaster, MA in the 1640s with wife Mary Gawkroger; father of triple-ancestor Capt. Jonas Prescott." },
     n_sheldon_me:    { relation: "The Eaton sisters' 9× & 10× great-grandparents", conf: "verified", text: "Early Maine settler William Scadlock (arr. c. 1630–1633, Biddeford/Cape Porpoise, ME), whose daughter Rebecca Scarlett Scadlock married William Sheldon (1622–1691)—parents of Ephraim Sheldon Sr. and Salem accuser Susannah Sheldon." },
     n_dane_eng:      { relation: "The Eaton sisters' 9× & 10× great-grandfathers", conf: "verified", text: "Hertfordshire tailor John Dane (Berkhamsted & Bishop's Stortford, author of a surviving Puritan memoir) and his son Rev. Francis Dane (baptized 20 Nov 1615, Bishop's Stortford; King's College, Cambridge), who emigrated to Roxbury & Ipswich, MA around 1636." },
-    n_johneaton:     { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Baptized 26 Dec 1590 in Hatton, Warwickshire; settled Salisbury & Haverhill, MA (1639–40) and founded the lineage leading to Nova Scotia Planter David Eaton." },
-    n_jonas:         { relation: "The Eaton sisters' triple ancestor (7× & 8× GGF)", conf: "verified", text: "The Eaton sisters descend from Capt. Jonas Prescott (1648–1723) THREE separate times—once via daughter Sarah Prescott (m. Deacon John Longley) and twice via daughter Mary Loker Prescott (m. Benjamin Farnsworth)!" },
+    n_johneaton:     { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Baptized 26 Dec 1590 in Hatton, Warwickshire (d. 29 Oct 1668, Haverhill); settled Salisbury & Haverhill, MA (1639–40) and founded the lineage leading to Nova Scotia Planter David Eaton." },
+    n_jonas:         { relation: "The Eaton sisters' triple ancestor (8× GGF three times)", conf: "verified", text: "The Eaton sisters descend from Capt. Jonas Prescott (1648–1723) THREE separate times at the same depth—once via daughter Sarah Prescott (m. Deacon John Longley) and twice via daughter Mary Loker Prescott (m. Benjamin Farnsworth)!" },
     n_payzant_caen:  { relation: "The Eaton sisters' 6×–8× great-grandparents (Normandy)", conf: "circumstantial", text: "Caen, Normandy Huguenot cloth merchants Samuel Paisant (b. c. 1632) & Judith Des Prés → Antoine Paisant (b. 1660) & Suzanne Lecocq (married 3 June 1685, four months before Louis XIV revoked the Edict of Nantes) → Louis Payzant, who fled France to St. Helier, Jersey and married Condé-sur-Noireau-born Marie Anne Noget (Jan. 1739/40) before sailing to Nova Scotia in June 1753. (Normandy generations above Louis come from published French Huguenot/Payzant research; not yet inspected directly in raw Calvados scans.)" },
-    n_jabez:         { relation: "The Eaton sisters' 7× great-grandparents", conf: "verified", text: "Jabez Greene Sr. (1673–1741) & Mary Barton (granddaughter of Samuel Gorton) of Warwick, RI—the literal paternal grandparents of Revolutionary War hero Maj. Gen. Nathanael Greene." },
-    n_dane:          { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Andover's 77-year-old senior minister who courageously rejected 'spectral evidence' in 1692 and petitioned to stop the Salem Witch Trials even while ~28 of his own family were accused." },
-    n_ephraim:       { relation: "The Eaton sisters' 8× great-grandfather", conf: "verified", text: "Maine war refugee who moved with his family to Salem Village; older brother of core Salem accuser Susannah Sheldon." },
-    n_longley:       { relation: "The Eaton sisters' 7× great-grandfather", conf: "verified", text: "Captured at age 12 in the 27 July 1694 Abenaki raid on Groton (which killed his parents and five siblings); lived 4–5 years as an adopted Abenaki youth before returning to become Groton's deacon and legislator." },
+    n_jabez:         { relation: "The Eaton sisters' 7× great-grandparents", conf: "verified", text: "Jabez Greene Sr. (1673–1741) & Mary Barton (1678–1713, granddaughter of Samuel Gorton) married 17 March 1697/98 in Warwick, RI—the literal paternal grandparents of Revolutionary War hero Maj. Gen. Nathanael Greene." },
+    n_dane:          { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Andover's 77-year-old senior minister (1615–1697) who courageously rejected 'spectral evidence' in 1692 and petitioned to stop the Salem Witch Trials even while ~28 of his own family were accused." },
+    n_ephraim:       { relation: "The Eaton sisters' 8× great-grandfather", conf: "verified", text: "Ephraim Sheldon Sr. (1670–1737), Maine war refugee who moved with his family to Salem Village; older brother of core Salem accuser Susannah Sheldon." },
+    n_longley:       { relation: "The Eaton sisters' 7× great-grandfather", conf: "verified", text: "Deacon John Longley (c. 1682–1750), captured at age 12 in the 27 July 1694 Abenaki raid on Groton (which killed his parents and five siblings); lived 4–5 years as an adopted Abenaki youth before returning to become Groton's deacon and legislator." },
     n_deborah_e:     { relation: "The Eaton sisters' 5× great-grandparents", conf: "verified", text: "David Eaton (1729–1803) & Deborah White (1732–1790) married in Tolland, CT (10 Oct 1751) and sailed north to Cornwallis, Nova Scotia in 1761 as New England Planters." },
     n_payzant:       { relation: "The Eaton sisters' direct 6× great-grandparents", conf: "verified", text: "Caen, Normandy Huguenot cloth merchant Louis Payzant & Marie Anne Noget fled France via Jersey to Lunenburg, Nova Scotia (1753). Killed 8 May 1756 on Covey's Island, Mahone Bay; one-month-pregnant Marie Anne and their four children were taken as British POWs to Quebec City, where daughter Lisette Payzant was born 26 Dec 1756 (baptized next day at Notre-Dame de Québec). Freed after the 1759 Fall of Quebec, they returned to Nova Scotia in 1760 (subject of Linda G. Layton's A Passion for Survival). Line: Lisette Payzant → Martha Jess → Sarah Alice Weaver → Benjamin Brown → Fannie Kate Brown → Ruth Hoyt → Clif Eaton → the Eaton sisters." },
     n_ruth_origins:  { relation: "Ruth's earliest documented adoptive roots", conf: "primary", text: "Ruth Leslie McDonald's adoptive family traces across the British Isles: James Thomson & Hellen Bell (m. 22 Oct 1775, Currie/Edinburgh → son David John Thomson b. 1790 Stepney, East London), Thomas & Mary Pooley (1829, Launceston, Cornwall), and John Stewart, Henry Moore & James Stanfield (1847 & 1867 marriages in Clonduff and Drumgooland, County Down, Northern Ireland)." },
-    n_lurvey:        { relation: "The Eaton sisters' 5× great-grandfather", conf: "verified", text: "Dogtown farmer & Revolutionary War patriot (DAR #A072444). Grabbed his musket on 8 August 1775 when British sloop HMS Falcon attacked Gloucester Harbor and was killed helping capture 35 British sailors." },
-    n_salem_merge:   { relation: "The Eaton sisters' 4× great-grandparents", conf: "verified", text: "Four generations after 1692, Amos Sheldon (Ephraim's descendant) married Mary Phelps (Rev. Francis Dane's descendant)—uniting the accuser's family and the anti-trial minister's family!" },
-    n_ns_delta:      { relation: "Six-Family Hub (Kings County, Nova Scotia)", conf: "verified", text: "Between 1753 and 1761, six separate ancestral lines (Eaton, White, Greene, Arnold, Prescott/Longley & Payzant) all settled within 15 miles of each other in Nova Scotia's Annapolis Valley." },
+    n_lurvey:        { relation: "The Eaton sisters' 5× great-grandfather", conf: "verified", text: "Dogtown farmer & Revolutionary War patriot (1739–1775, DAR #A072444). Grabbed his musket on 8 August 1775 when British sloop HMS Falcon attacked Gloucester Harbor and was killed helping capture 35 British sailors." },
+    n_salem_merge:   { relation: "The Eaton sisters' 4× great-grandparents", conf: "verified", text: "Four generations after 1692, Amos Sheldon (b. 1785, Ephraim's descendant) married Mary Phelps (b. 1786, Rev. Francis Dane's descendant) around 1810—uniting the accuser's family and the anti-trial minister's family!" },
+    n_ns_delta:      { relation: "Six-Family Hub (Kings County, Nova Scotia)", conf: "verified", text: "Between 1753 and 1761, six separate ancestral lines (Eaton, White, Greene, Arnold, Prescott/Longley & Payzant—the latter arriving first in Lunenburg County in 1753 before joining Kings County after 1760) converged within 15 miles of each other in Nova Scotia's Annapolis Valley." },
     n_joseph:        { relation: "The Eaton sisters' 4× great-grandparents", conf: "open", text: "Joseph Eaton (b. c. 1795 NH) & Abigail Chase in Londonderry, NH. Solidly proven back to 1795 via the 1850 Census & 1923 death certificate; Joseph's parents remain an open brick wall." },
     n_civilwar:      { relation: "The Eaton sisters' 2× great-grandfather", conf: "primary", text: "James Henry Eaton (1848–1923, Clif's paternal great-grandfather) enlisted as a teenager in the Union Army's New Hampshire Volunteer Heavy Artillery during the Civil War, later returning to Derry, NH and marrying his step-sister Hannah Elizabeth Sheldon." },
     n_hoyt_brown:    { relation: "The Eaton sisters' great-grandparents", conf: "primary", text: "Newburyport pharmacist Frank Hoyt ('the man with a heart for the poor') married Nova Scotia-born Fannie Kate Brown in 1896. Their son Malcolm Keith Hoyt gave his name to Newburyport's Malcolm Hoyt Drive." },
-    n_ruth_celtic:   { relation: "Ruth's Adoptive Heritage", conf: "primary", plates: ["nat1888", "marriage1921", "census1930"], text: "Ruth Leslie McDonald's adoptive parents Frank Lester McDonald & Mabel Moore Stewart trace to Currie/Edinburgh (1775), Stepney East London (1790), Launceston Cornwall (1829), Prince Edward Island, and County Down, Northern Ireland (1847/1867)." },
+    n_ruth_celtic:   { relation: "Ruth's Adoptive Heritage", conf: "primary", plates: ["nat1888", "marriage1921", "census1930"], text: "Ruth Leslie McDonald's adoptive parents Frank Lester McDonald & Mabel Moore Stewart (m. 8 Oct 1921, Brookline) trace to Currie/Edinburgh (1775), Stepney East London (1790), Launceston Cornwall (1829), Prince Edward Island, and County Down, Northern Ireland (1847/1867)." },
     n_ruth_open:     { relation: "Open Chapter · 1927 Adoption", conf: "open", text: "Ruth was adopted under age 2 (shown age 2 at 155 Mason Terrace, Brookline in April 1930). Under M.G.L. c. 46, § 2C, any of the Eaton sisters can request Ruth's original pre-adoption 1927 birth certificate via Massachusetts Form R-109." },
-    n_1925:          { relation: "The Eaton sisters' paternal grandparents", conf: "primary", text: "Clifton Theodore Eaton (1902–1962) & Ruth Virginia Hoyt (1901–1989), married 19 Nov 1925 at 6 Park Street, Newburyport 'under an arch of pink chrysanthemums and a lighted wedding bell of pink and white rose petals.'" },
-    n_wink_ruth:     { relation: "The Eaton sisters' parents", conf: "primary", text: "Clif 'Wink' Eaton (Clifton Hoyt Eaton, 1928–2015; WWII Coast Guard, Yale '51, HBS, President of Gillette Safety Razor Division & Group VP of Gillette North America, Cooper Canada) & Ruth Leslie McDonald (1927–1998; Mount Holyoke B.A., Yale M.A.)." },
+    n_1925:          { relation: "The Eaton sisters' paternal grandparents", conf: "primary", text: "Clifton Theodore Eaton (1902–1962) & Ruth Virginia Hoyt (1901–1989), married 18 Nov 1925 at 6 Park Street, Newburyport 'under an arch of pink chrysanthemums and a lighted wedding bell of pink and white rose petals.'" },
+    n_wink_ruth:     { relation: "The Eaton sisters' parents", conf: "primary", text: "Clif 'Wink' Eaton (Clifton Hoyt Eaton, 1928–2015; WWII Coast Guard, Yale '51, HBS, President of Gillette Safety Razor Division & Group VP of Gillette North America, Cooper Canada) & Ruth Leslie McDonald (1927–1998; Mount Holyoke B.A., Yale M.A.), married 29 March 1952 in Brookline." },
     n_sisters:       { relation: "Starting point of this tree", conf: "primary", text: "The four daughters of Clif 'Wink' Eaton (1928–2015) and Ruth Leslie McDonald (1927–1998). Every relationship and generation count across this five-century chart is measured upward from the Eaton sisters." },
     f_dickinson:     { relation: "The Eaton sisters' 8th cousin 3× removed", conf: "verified", plates: ["monDickinson"], text: "Poet Emily Dickinson (1830–1886) shares Robert White & Bridget Allgar (the Eaton sisters' 10× great-grandparents; Emily's 7× GGPs via Elder John White's sisters Anna Porter & Mary Loomis). Amherst was originally part of Elder John White's town of Hadley." },
     f_arnold:        { relation: "The Eaton sisters' 3rd cousin 8× removed (NOT direct!)", conf: "verified", plates: ["arnold119"], text: "Revolutionary general turned West Point traitor Benedict Arnold (1741–1801) descended from William Arnold's elder son (Gov. Benedict Arnold), whereas the Eaton line descends cleanly from loyal younger brother Deputy Gov. Stephen Arnold." },
-    f_prescott:      { relation: "The Eaton sisters' triple cousin (1st cousin 6×–7× removed)", conf: "verified", plates: ["monPrescott"], text: "Col. William Prescott (1726–1795) commanded the colonial redoubt at the Battle of Bunker Hill (17 June 1775)—'Don't fire until you see the whites of their eyes!' The Eaton sisters descend three separate times from his grandfather Capt. Jonas Prescott." },
+    f_prescott:      { relation: "The Eaton sisters' triple cousin (1st cousin 8× removed, three ways)", conf: "verified", plates: ["monPrescott"], text: "Col. William Prescott (1726–1795) commanded the colonial redoubt at the Battle of Bunker Hill (17 June 1775)—'Don't fire until you see the whites of their eyes!' The Eaton sisters descend three separate times from his grandfather Capt. Jonas Prescott." },
     f_greene:        { relation: "The Eaton sisters' 1st cousin 7× removed", conf: "verified", plates: ["monGreene"], text: "Maj. Gen. Nathanael Greene (1742–1786) was George Washington's chief deputy and victor of the Southern Campaign. The Eaton sisters' 5× great-grandmother Susannah (Greene) Weaver was literally General Greene's first cousin!" },
-    f_susannah:      { relation: "The Eaton sisters' 8× great-aunt (sister of Ephraim Sheldon Sr.)", conf: "verified", plates: ["monSalem"], text: "18-year-old Susannah Sheldon filed 24+ Salem depositions in 1692 (including against the Eaton sisters' probable 8× great-uncle John Proctor of The Crucible), though neighbor Robert Moulton Jr. caught her in contradictions on 29 June 1692." },
-    f_lydia:         { relation: "The Eaton sisters' 7× great-aunt (sister of Deacon John Longley)", conf: "verified", text: "Captured alongside her 12-year-old brother John (the Eaton sisters' 7× great-grandfather) in the 1694 Groton Raid, 20-year-old Lydia Longley (1674–1758) was ransomed in Montreal, converted to Catholicism, joined Congrégation de Notre-Dame as Sister Sainte-Madeleine, and became known as 'The First American Nun.'" },
-    f_pugwash:       { relation: "The Eaton sisters' 4th cousin 2× removed", conf: "verified", plates: ["monPugwash"], text: "Financier & philanthropist Cyrus S. Eaton (1883–1979) descended from David Eaton (1729–1803, the Eaton sisters' 5× great-grandfather). Inspired by the 1955 Russell–Einstein Manifesto, he hosted the 1957 Pugwash Conferences in Pugwash, Nova Scotia bringing Western & Soviet physicists together to avert nuclear catastrophe—winner of the 1995 Nobel Peace Prize." }
+    f_susannah:      { relation: "The Eaton sisters' 8× great-grand-aunt (sister of Ephraim Sheldon Sr.)", conf: "verified", plates: ["monSalem"], text: "18-year-old Susannah Sheldon (c. 1674–1697) filed 24+ Salem depositions in 1692 (including against the Eaton sisters' probable 8× great-grand-uncle John Proctor of The Crucible), though neighbor Robert Moulton Jr. caught her in contradictions on 29 June 1692." },
+    f_lydia:         { relation: "The Eaton sisters' 7× great-grand-aunt (sister of Deacon John Longley)", conf: "verified", text: "Captured alongside her 12-year-old brother John (the Eaton sisters' 7× great-grandfather) in the 1694 Groton Raid, 20-year-old Lydia Longley (1674–1758) was ransomed in Montreal, converted to Catholicism, joined Congrégation de Notre-Dame as Sister Sainte-Madeleine, and became known as 'The First American Nun.'" },
+    f_pugwash:       { relation: "The Eaton sisters' 4th cousin 2× removed", conf: "verified", plates: ["monPugwash"], text: "Financier & philanthropist Cyrus S. Eaton (1883–1979) descended from David Eaton (1729–1803, the Eaton sisters' 5× great-grandfather). Inspired by the 1955 Russell–Einstein Manifesto, he hosted the 1957 Pugwash Conferences in Pugwash, Nova Scotia bringing East & West scientists together to avert nuclear catastrophe—winner of the 1995 Nobel Peace Prize." }
   },
 
-  // Complete Plain-English Audited Pedigree Table for the Vault Modal
+  // Complete Plain-English Audited Pedigree Table for the Vault Modal (consistently from the Eaton sisters' perspective)
   pedigree: [
-    { ancestor: "Richard Gawkroger (c. 1504–1508)", place: "Sowerby, West Yorkshire, England", line: "Maternal (Brown / Prescott)", conf: "verified",
+    { ancestor: "Richard Gawkroger (c. 1504–1570)", place: "Sowerby, West Yorkshire, England", line: "Clif's Maternal (Brown / Prescott)", conf: "verified",
       proof: "Earliest documented ancestor anywhere; vetted in The American Genealogist (TAG 40:22–29) via Mary Gawkroger m. John Prescott (1629)." },
-    { ancestor: "Thomas Eaton & Isabel Baker (~1535)", place: "Rowington, Warwickshire, England", line: "Maternal (Nova Scotia Eaton)", conf: "verified",
+    { ancestor: "Thomas Eaton (c. 1535–1571) & Isabel Baker", place: "Rowington, Warwickshire, England", line: "Clif's Maternal (Nova Scotia Eaton)", conf: "verified",
       proof: "Established by Douglas Richardson (TAG Vol. 68, 1993) as grandparents of 1639–40 immigrant John Eaton Sr." },
-    { ancestor: "Robert Greene of Bowridge Hill (1543)", place: "Gillingham, Dorset, England", line: "Maternal (Weaver / Greene)", conf: "verified",
+    { ancestor: "Robert Greene of Bowridge Hill (1543)", place: "Gillingham, Dorset, England", line: "Clif's Maternal (Weaver / Greene)", conf: "verified",
       proof: "1543 Henry VIII Subsidy Roll; ancestor of 1635 immigrant Surgeon John Greene (double descent via sons James & Thomas)." },
-    { ancestor: "Nicholas Arnold & Alice Gulley (c. 1550–1623)", place: "Ilchester & Northover, Somerset, England", line: "Maternal (Weaver / Arnold)", conf: "verified",
+    { ancestor: "Nicholas Arnold & Alice Gulley (c. 1550–1623)", place: "Ilchester & Northover, Somerset, England", line: "Clif's Maternal (Weaver / Arnold)", conf: "verified",
       proof: "NEHGR Vol. 69 & Ilchester parish register signed by son William Arnold's own hand (26 Jan 1622/3)." },
-    { ancestor: "Robert White & Bridget Allgar (m. 1585)", place: "Shalford & Messing, Essex, England", line: "Maternal (Eaton / White)", conf: "verified",
+    { ancestor: "Robert White & Bridget Allgar (m. 1585)", place: "Shalford & Messing, Essex, England", line: "Clif's Maternal (Eaton / White)", conf: "verified",
       proof: "NEHGR Vol. 55 (1901) & Great Migration Begins; shared ancestors with poet Emily Dickinson." },
-    { ancestor: "John Maplet & Mary Maplet (bap. 1608/9)", place: "St. Lawrence Jewry, City of London", line: "Maternal (Greene / Gorton)", conf: "verified",
+    { ancestor: "John Maplet & Mary Maplet (bap. 1608/9)", place: "St. Lawrence Jewry, City of London", line: "Clif's Maternal (Greene / Gorton)", conf: "verified",
       proof: "St. Lawrence Jewry parish register (beside the Guildhall); Mary married Warwick founder Samuel Gorton in 1628." },
-    { ancestor: "Richard Ingersoll (arr. 15 May 1629)", place: "Bedfordshire → Salem, MA (2nd Mayflower)", line: "Maternal (Hoyt / Pettingill)", conf: "verified",
+    { ancestor: "Richard Ingersoll (1587–1644, arr. 15 May 1629)", place: "Bedfordshire → Salem, MA (2nd Mayflower)", line: "Clif's Maternal (Hoyt / Pettingill)", conf: "verified",
       proof: "Earliest verified American arrival! Sutton 1624/5 baptism of Joanna, 1644 Essex will, Mathew Pettingell 1714 will, Newbury VR." },
-    { ancestor: "Arthur Mackworth (arr. c. 1630)", place: "Falmouth / Mackworth Island, Maine", line: "Maternal (Hoyt / Lurvey / Wharfe)", conf: "verified",
+    { ancestor: "Arthur Mackworth (c. 1598–1658, arr. c. 1630)", place: "Falmouth / Mackworth Island, Maine", line: "Clif's Maternal (Hoyt / Lurvey / Wharfe)", conf: "verified",
       proof: "1666 York Deed, Jane Mackworth's 1676 will, and Gloucester VR p. 754 ('Arthar Wharff, s. Nathanaell and Anna, Mar. 5, 1693-4')." },
-    { ancestor: "Elder John White (arr. Sep 1632, Lyon)", place: "Cambridge, MA → Hartford, CT & Hadley, MA", line: "Maternal (Eaton / White)", conf: "verified",
+    { ancestor: "Elder John White (c. 1590–1683, arr. Sep 1632)", place: "Cambridge, MA → Hartford, CT & Hadley, MA", line: "Clif's Maternal (Eaton / White)", conf: "verified",
       proof: "Hartford Founders Monument; Kellogg's Memorials of Elder John White (1860, pp. 16, 55) & Nova Scotia Eatons (1885)." },
-    { ancestor: "William Arnold & Surgeon John Greene (Jun 1635)", place: "Providence & Warwick, Rhode Island", line: "Maternal (Weaver / Greene / Arnold)", conf: "verified",
+    { ancestor: "William Arnold & Surgeon John Greene (Jun 1635)", place: "Providence & Warwick, Rhode Island", line: "Clif's Maternal (Weaver / Greene / Arnold)", conf: "verified",
       proof: "Arnold Memorial (1935, p. 119), Greenes of RI (1903), Jabez Greene Jr. 1753 will, James Brown 1868 will." },
-    { ancestor: "Rev. Francis Dane (1615–1697) & 8× Great-Aunt Susannah Sheldon", place: "Andover & Salem Village, MA (1692)", line: "Paternal (Hannah Sheldon / Phelps)", conf: "verified",
+    { ancestor: "Rev. Francis Dane (1615–1697) & 8× Great-Grand-Aunt Susannah Sheldon", place: "Andover & Salem Village, MA (1692)", line: "Clif's Paternal (Hannah Sheldon / Phelps)", conf: "verified",
       proof: "Rev. Dane's 1697 will, Andover VR Vol. 1 ('Francis Phelps, bp. Jan. 17, 1720'), Salem Witchcraft Papers (incl. Robert Moulton Jr. 29 Jun 1692)." },
-    { ancestor: "Deacon John Longley (1682–1750) & Sister Lydia Longley", place: "Groton, MA → Montreal (1694 Raid)", line: "Maternal (Eaton / Farnsworth)", conf: "verified",
+    { ancestor: "Deacon John Longley (c. 1682–1750) & Sister Lydia Longley", place: "Groton, MA → Montreal (1694 Raid)", line: "Clif's Maternal (Eaton / Farnsworth)", conf: "verified",
       proof: "Groton VR, Prescott Memorial (1870), Farnsworth Memorial (1897); triple descent from Capt. Jonas Prescott." },
-    { ancestor: "Louis Payzant (c. 1698–1756) & Marie Anne Noget", place: "Caen, Normandy → Lunenburg, Nova Scotia → Quebec", line: "Maternal (Weaver / Jess / Payzant)", conf: "verified",
+    { ancestor: "Louis Payzant (c. 1698–1756) & Marie Anne Noget", place: "Caen, Normandy → Lunenburg, Nova Scotia → Quebec", line: "Clif's Maternal (Weaver / Jess / Payzant)", conf: "verified",
       proof: "27 Dec 1756 Notre-Dame de Québec baptismal transcript (ANQ CN301, S1/36, p. 91v), 1770/1778 Nova Scotia Probate." },
-    { ancestor: "Peter Lurvey (1739–8 Aug 1775)", place: "Gloucester, MA (Battle vs. HMS Falcon)", line: "Maternal (Hoyt / Phipps / Lurvey)", conf: "verified",
+    { ancestor: "Peter Lurvey (1739–8 Aug 1775)", place: "Gloucester, MA (Battle vs. HMS Falcon)", line: "Clif's Maternal (Hoyt / Phipps / Lurvey)", conf: "verified",
       proof: "Gloucester VR, 19 Jul 1775 Rev. War muster roll (QGNX-B4FM), Babson's History of Gloucester (1860), DAR #A072444." },
-    { ancestor: "William Dodge Sr. (1629), John Perkins Sr. (1631) & John Proctor", place: "Salem & Ipswich, MA (The Crucible)", line: "Paternal (Helen Brown / Burnham)", conf: "circumstantial",
+    { ancestor: "William Dodge Sr. (1629), John Perkins Sr. (1631) & John Proctor", place: "Salem & Ipswich, MA (The Crucible)", line: "Clif's Paternal (Helen Brown / Burnham)", conf: "circumstantial",
       proof: "Colonial lines above 1770 are proven, but rest on the strong circumstantial 1770 Edgecomb, ME Joseph Burnham bridge." },
-    { ancestor: "Joseph Eaton (b. c. 1795) & Abigail Chase", place: "Londonderry, New Hampshire", line: "Direct Paternal Eaton", conf: "open",
+    { ancestor: "Joseph Eaton (b. c. 1795) & Abigail Chase", place: "Londonderry, New Hampshire", line: "Clif's Direct Paternal Eaton", conf: "open",
       proof: "Proven to 1795 via 1850 Londonderry Census & 1923 death cert; parents above 1795 remain an open brick wall." },
-    { ancestor: "James Henry Eaton (1848–1923) & Hannah Elizabeth Sheldon", place: "Londonderry & Derry, NH (Civil War)", line: "Direct Paternal Eaton", conf: "primary",
+    { ancestor: "James Henry Eaton (1848–1923) & Hannah Elizabeth Sheldon", place: "Londonderry & Derry, NH (Civil War)", line: "Clif's Direct Paternal Eaton", conf: "primary",
       proof: "19 Oct 1858 Salem NH marriage (FLF6-WM2) proving step-sibling marriage; 1923 Derry, NH death cert (FSJ4-821); NH Vol. Heavy Artillery." },
-    { ancestor: "Frank Hoyt (1875–1950) & Fannie Kate Brown (1878–1946)", place: "Kings County, Nova Scotia → Newburyport, MA", line: "Maternal (Hoyt / Brown)", conf: "primary",
+    { ancestor: "Frank Hoyt (1875–1950) & Fannie Kate Brown (1878–1946)", place: "Kings County, Nova Scotia → Newburyport, MA", line: "Clif's Maternal (Hoyt / Brown)", conf: "primary",
       proof: "12 Mar 1896 Newburyport marriage, 1881 Canning, Nova Scotia census, 1950 Newburyport Daily News tribute & 1955 Malcolm Hoyt park article." },
     { ancestor: "Ruth Leslie (McDonald) Eaton (1927–1998)", place: "Brookline ← PEI, Cornwall, London, Co. Down", line: "Mother (Adoptive + Open Birth)", conf: "primary",
       proof: "1930 Brookline Census (age 2), 1921 marriage, 1888 naturalization, 1847/1867 Co. Down marriages, 1829 Cornwall & 1790 Stepney baptisms. Biological birth open via MA Form R-109." }

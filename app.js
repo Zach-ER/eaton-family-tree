@@ -57,12 +57,12 @@
   // App state
   const state = {
     stopIdx: 0,
-    camX: 1610,
+    camX: 1640,
     camY: 2875,
-    zoom: 0.88,
-    renderX: 1610,
+    zoom: 0.85,
+    renderX: 1640,
     renderY: 2875,
-    renderZoom: 0.88,
+    renderZoom: 0.85,
     rafId: null,
     cardHidden: false,
     autoTimer: null,
@@ -92,7 +92,7 @@
     n_gawkroger:     "top",
     n_eaton_eng:     "bottom",
     n_somerset:      "top",
-    n_london:        "right",
+    n_london:        "bottom",
     n_kimball:       "bottom",
     n_ingersoll_eng: "top",
     n_elderwhite:    "top",
@@ -107,19 +107,19 @@
     n_payzant_caen:  "top",
     n_jabez:         "left",
     n_dane:          "left",
-    n_ephraim:       "right",
+    n_ephraim:       "bottom",
     n_longley:       "right",
     n_deborah_e:     "left",
     n_payzant:       "right",
     n_ruth_origins:  "top",
     n_lurvey:        "right",
-    n_salem_merge:   "right",
-    n_ns_delta:      "bottom",
+    n_salem_merge:   "left",
+    n_ns_delta:      "left",
     n_joseph:        "left",
     n_civilwar:      "right",
     n_hoyt_brown:    "left",
     n_ruth_celtic:   "right",
-    n_ruth_open:     "bottom",
+    n_ruth_open:     "top",
     n_1925:          "left",
     n_wink_ruth:     "left",
     n_sisters:       "right",
@@ -129,7 +129,7 @@
     f_greene:        "bottom",
     f_susannah:      "bottom",
     f_lydia:         "bottom",
-    f_pugwash:       "bottom"
+    f_pugwash:       "right"
   };
 
   function svgEl(tag, attrs = {}) {
@@ -248,37 +248,41 @@
         g.appendChild(ic);
       }
 
-      // Compute clean frosted label card around the node
+      // Compute clean frosted label card around the node (exact measured text width after mount!)
       const align = LABEL_POS[n.id] || "right";
-      const approxW = Math.max(152, Math.min(242, Math.max(n.label.length * 8.2, n.sub.length * 6.0) + 22));
+      const approxW = Math.max(156, Math.max(n.year.length * 7.2, n.label.length * 8.6, n.sub.length * 6.3) + 26);
       const boxH = 52;
-      let bx = n.x + n.r + 14;
-      let by = n.y - boxH / 2;
+      const calcBox = (w) => {
+        let bx = n.x + n.r + 14;
+        let by = n.y - boxH / 2;
+        if (align === "left") {
+          bx = n.x - n.r - 14 - w;
+        } else if (align === "top") {
+          bx = n.x - w / 2;
+          by = n.y - n.r - 14 - boxH;
+        } else if (align === "bottom") {
+          bx = n.x - w / 2;
+          by = n.y + n.r + 14;
+        }
+        return { bx, by };
+      };
+      const initBox = calcBox(approxW);
 
-      if (align === "left") {
-        bx = n.x - n.r - 14 - approxW;
-      } else if (align === "top") {
-        bx = n.x - approxW / 2;
-        by = n.y - n.r - 14 - boxH;
-      } else if (align === "bottom") {
-        bx = n.x - approxW / 2;
-        by = n.y + n.r + 14;
-      }
-
-      g.appendChild(svgEl("rect", {
-        x: bx, y: by, width: approxW, height: boxH,
+      const bgRect = svgEl("rect", {
+        x: initBox.bx, y: initBox.by, width: approxW, height: boxH,
         class: "node-label-bg"
-      }));
+      });
+      g.appendChild(bgRect);
 
-      const tYear = svgEl("text", { x: bx + 10, y: by + 15, fill: n.color, class: "node-year" });
+      const tYear = svgEl("text", { x: initBox.bx + 10, y: initBox.by + 15, fill: n.color, class: "node-year" });
       tYear.textContent = n.year;
       g.appendChild(tYear);
 
-      const tName = svgEl("text", { x: bx + 10, y: by + 31, class: "node-title" });
+      const tName = svgEl("text", { x: initBox.bx + 10, y: initBox.by + 31, class: "node-title" });
       tName.textContent = n.label;
       g.appendChild(tName);
 
-      const tSub = svgEl("text", { x: bx + 10, y: by + 44, class: "node-sub" });
+      const tSub = svgEl("text", { x: initBox.bx + 10, y: initBox.by + 44, class: "node-sub" });
       tSub.textContent = n.sub;
       g.appendChild(tSub);
 
@@ -290,10 +294,32 @@
       };
       g.addEventListener("click", onActivate);
       g.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") onActivate(e);
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          onActivate(e);
+        }
       });
 
       nodesLayer.appendChild(g);
+
+      // Measure actual rendered SVG text widths so no pill ever clips or crowds its border
+      try {
+        const measured = Math.max(
+          tYear.getComputedTextLength(),
+          tName.getComputedTextLength(),
+          tSub.getComputedTextLength()
+        );
+        if (measured > 0) {
+          const finalW = Math.max(152, Math.ceil(measured + 24));
+          const finalBox = calcBox(finalW);
+          bgRect.setAttribute("x", String(finalBox.bx));
+          bgRect.setAttribute("y", String(finalBox.by));
+          bgRect.setAttribute("width", String(finalW));
+          tYear.setAttribute("x", String(finalBox.bx + 11));
+          tName.setAttribute("x", String(finalBox.bx + 11));
+          tSub.setAttribute("x", String(finalBox.bx + 11));
+        }
+      } catch (_) {}
     });
   }
 
@@ -354,11 +380,11 @@
     const { availW, availH } = getVisibleCenter();
     let targetZoom = stop.camera.zoom;
 
-    // On Bird's-Eye Overview, fit the whole 2400x3200 watershed cleanly in the open canvas
+    // On Bird's-Eye Overview, fit the whole 2400x3200 chart cleanly in the open canvas
     if (stop.dir === "overview") {
       const fitW = (availW - 84) / DATA.world.width;
       const fitH = (availH - 96) / DATA.world.height;
-      targetZoom = Math.max(0.20, Math.min(0.45, Math.min(fitW, fitH)));
+      targetZoom = Math.max(0.15, Math.min(0.45, Math.min(fitW, fitH)));
     } else if (availW < 760) {
       // Slightly zoom out on narrower screens so nearby context stays visible
       targetZoom = Math.max(0.55, targetZoom * 0.82);
@@ -653,7 +679,7 @@
       e.preventDefault();
       stopAutoPlay();
       const factor = e.deltaY < 0 ? 1.12 : 0.89;
-      const nextZoom = Math.max(0.22, Math.min(2.1, state.zoom * factor));
+      const nextZoom = Math.max(0.15, Math.min(2.1, state.zoom * factor));
       state.zoom = nextZoom;
       applyCamera(false);
     }, { passive: false });
@@ -665,7 +691,7 @@
     });
     document.getElementById("btnZoomOut").addEventListener("click", () => {
       stopAutoPlay();
-      state.zoom = Math.max(0.22, state.zoom * 0.82);
+      state.zoom = Math.max(0.15, state.zoom * 0.82);
       applyCamera(true);
     });
     document.getElementById("btnRefocus").addEventListener("click", () => {
@@ -736,7 +762,7 @@
     vaultSearch.addEventListener("input", renderVaultTable);
     renderVaultTable();
 
-    // 17-Plate Gallery
+    // 32-Plate Gallery
     vaultGallery.innerHTML = state.plateList.map((pl) => `
       <button class="vault-plate-card" type="button" data-plate="${pl.id}">
         <img src="${pl.src}" alt="${pl.title}" loading="lazy" />
@@ -837,11 +863,16 @@
       state.cardHidden = !state.cardHidden;
       storyCard.classList.toggle("is-hidden", state.cardHidden);
       btnToggleCard.textContent = state.cardHidden ? "Show Story" : "Hide Story";
-      flyToStopCamera(DATA.stops[state.stopIdx], true);
+      if (DATA.stops[state.stopIdx].dir === "overview") {
+        flyToStopCamera(DATA.stops[state.stopIdx], true);
+      } else {
+        applyCamera(false);
+      }
     });
 
     btnGeoExpand.addEventListener("click", () => {
       geoCard.classList.remove("is-collapsed");
+      btnGeoCollapse.textContent = "−";
       geoCard.classList.toggle("is-expanded");
     });
     btnGeoCollapse.addEventListener("click", () => {
@@ -919,11 +950,11 @@
     window.addEventListener("pointercancel", endLbDrag);
 
     window.addEventListener("keydown", (e) => {
-      if (document.activeElement === vaultSearch) return;
       if (e.key === "Escape") {
         if (lightbox.classList.contains("is-open")) { closeLightbox(); return; }
         if (vaultModal.classList.contains("is-open")) { vaultModal.classList.remove("is-open"); return; }
       }
+      if (document.activeElement === vaultSearch) return;
       if (lightbox.classList.contains("is-open")) {
         if (e.key === "ArrowLeft") { state.lbIndex = (state.lbIndex - 1 + state.plateList.length) % state.plateList.length; showLightboxPlate(); }
         if (e.key === "ArrowRight") { state.lbIndex = (state.lbIndex + 1) % state.plateList.length; showLightboxPlate(); }
@@ -931,17 +962,18 @@
       }
       if (vaultModal.classList.contains("is-open")) return;
 
+      if (e.key === " " && e.target.closest("button, a, input, [role='button']")) return;
+
       if (e.key === "ArrowRight" || e.key === " ") {
         e.preventDefault();
         stopAutoPlay();
         state.selectedNodeId = null;
-        state.selectedNodeId = null;
-      goToStop(state.stopIdx + 1);
+        goToStop(state.stopIdx + 1);
       } else if (e.key === "ArrowLeft") {
         e.preventDefault();
         stopAutoPlay();
         state.selectedNodeId = null;
-        goToStop(state.stopIdx - 1);
+        if (state.stopIdx > 0) goToStop(state.stopIdx - 1);
       }
     });
 
