@@ -338,7 +338,7 @@ body {
 .node-group.is-dim .node-label-bg {
   fill: #f4ecda;
   stroke: #b9a482;
-  opacity: 0.96;
+  opacity: 1;
 }
 .node-group.is-focus { opacity: 1; }
 
