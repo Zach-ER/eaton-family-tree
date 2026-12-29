@@ -387,15 +387,17 @@ window.EATON_WATERSHED = {
     { id: "joseph_eaton", name: "Londonderry NH / Joseph Eaton (Open pre-1795)", color: "#6b3f7d", width: 4.5, kind: "open",
       d: "M 1715 1860 C 1715 2000, 1718 2100, 1720 2200" },
 
-    // CLIFTON EATON COMBINED RIVER -> WINK & RUTH GRAND CONFLUENCE
+    // CLIFTON EATON COMBINED RIVER -> CLIF & RUTH -> THE EATON SISTERS
     { id: "clif_final", name: "Clif 'Wink' Eaton", color: "#8f5414", width: 13.5, kind: "main",
-      d: "M 1410 2640 C 1450 2760, 1490 2840, 1540 2950" },
+      d: "M 1410 2640 C 1450 2725, 1495 2785, 1540 2845" },
+    { id: "eaton_sisters", name: "The Eaton Sisters", color: "#8f5414", width: 14.5, kind: "main",
+      d: "M 1540 2845 C 1540 2910, 1540 2970, 1540 3030" },
 
     // RUTH MCDONALD PARALLEL CELTIC RIVER + OPEN ADOPTION SPRING
     { id: "ruth_adoptive", name: "Ruth McDonald Adoptive (Scotland · London · Cornwall · Co. Down)", color: "#2b6e49", width: 8.5, kind: "main",
-      d: "M 2080 1620 C 2080 1880, 2060 2120, 2030 2340 C 1990 2580, 1930 2720, 1860 2800 C 1760 2890, 1640 2930, 1540 2950" },
+      d: "M 2080 1620 C 2080 1880, 2060 2120, 2030 2340 C 1990 2560, 1930 2700, 1860 2765 C 1760 2825, 1640 2845, 1540 2845" },
     { id: "ruth_bio_open", name: "Ruth's Uncharted 1927 Biological Spring", color: "#b87d1e", width: 4.5, kind: "open",
-      d: "M 2180 2560 C 2120 2680, 1990 2760, 1860 2800" },
+      d: "M 2180 2560 C 2120 2655, 1990 2725, 1860 2765" },
 
     // SIDE-CHANNEL DETOUR FORKS (Famous Relatives & Historical Interludes!)
     { id: "fork_dickinson", name: "Detour: Emily Dickinson", color: "#9c6814", width: 4.5, kind: "fork",
@@ -453,7 +455,8 @@ window.EATON_WATERSHED = {
     { id: "n_ruth_celtic",x: 2030, y: 2340,r: 13, color: "#2b6e49", kind: "milestone", year: "1775–1921", label: "McDonald & Stewart", sub: "Edinburgh · London · Cornwall · Co. Down", stopIdx: 13 },
     { id: "n_ruth_open",  x: 2180, y: 2560,r: 11, color: "#b87d1e", kind: "open", year: "1927 ?", label: "Open Birth Record", sub: "Open via MA Form R-109", stopIdx: 13 },
     { id: "n_1925",       x: 1410, y: 2640,r: 13, color: "#8f5414", kind: "confluence", year: "1925", label: "Clifton T. Eaton + Ruth Hoyt", sub: "Pink Chrysanthemum Wedding", stopIdx: 12 },
-    { id: "n_wink_ruth",  x: 1540, y: 2950,r: 22, color: "#8f5414", kind: "home", year: "1928–2015", label: "Clif Eaton & Ruth McDonald", sub: "Brookline · Newburyport · West Falmouth", stopIdx: 0 },
+    { id: "n_wink_ruth",  x: 1540, y: 2845,r: 17, color: "#8f5414", kind: "confluence", year: "1928–2015", label: "Clif Eaton & Ruth McDonald", sub: "Brookline · Newburyport · West Falmouth", stopIdx: 0 },
+    { id: "n_sisters",    x: 1540, y: 3030,r: 22, color: "#8f5414", kind: "home", year: "Starting Point", label: "The Eaton Sisters", sub: "Four Daughters of Clif & Ruth", stopIdx: 0 },
 
     // FAMOUS SIDE-FORK TERMINALS (Act II American History Descent!)
     { id: "f_dickinson",  x: 330,  y: 740,  r: 15, color: "#9c6814", kind: "fork", year: "1830–1886", label: "Emily Dickinson", sub: "Eaton sisters' 8th Cousin 3× Removed", stopIdx: 10 },
@@ -495,17 +498,17 @@ window.EATON_WATERSHED = {
       phase: "Part 1 · Going Back ↑",
       dir: "start",
       num: "01",
-      era: "1928 – 2015",
-      title: "Start at Home: Clif & Ruth",
-      subtitle: "West Falmouth, Brookline & Newburyport",
+      era: "Present ← 1928",
+      title: "Start Here: The Eaton Sisters",
+      subtitle: "Tracing Five Centuries Upward from Clif & Ruth’s Four Daughters",
       conf: "primary",
-      camera: { x: 1620, y: 2790, zoom: 0.90 },
-      focusNodes: ["n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
-      focusStreams: ["clif_final", "ruth_adoptive", "ruth_bio_open"],
+      camera: { x: 1610, y: 2875, zoom: 0.88 },
+      focusNodes: ["n_sisters", "n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
+      focusStreams: ["eaton_sisters", "clif_final", "ruth_adoptive", "ruth_bio_open"],
       geo: "capecod",
       story: [
-        "We start with the Eaton sisters’ parents: <strong>Clif “Wink” Eaton</strong> (Clifton Hoyt Eaton, 1928–2015; Newburyport High baseball player, Coast Guard veteran, Yale ’51, President of Gillette’s Safety Razor Division & Group VP of Gillette North America) and <strong>Ruth Leslie McDonald</strong> (1927–1998; Mount Holyoke B.A., Yale M.A.).",
-        "First, we’ll step back through five centuries to establish the family’s oldest documented ancestors—then come back forward chronologically through the main chapters of American history they lived through."
+        "We start at the base of the tree with <strong>the four Eaton sisters</strong> and their parents: <strong>Clif “Wink” Eaton</strong> (Clifton Hoyt Eaton, 1928–2015; Newburyport High baseball player, Coast Guard veteran, Yale ’51, President of Gillette’s Safety Razor Division & Group VP of Gillette North America) and <strong>Ruth Leslie McDonald</strong> (1927–1998; Mount Holyoke B.A., Yale M.A.).",
+        "Every relationship in this chart is measured from the Eaton sisters. First, we’ll step back through five centuries to establish the oldest documented ancestors—then travel forward chronologically through the chapters of American history they lived through."
       ],
       historyLesson: {
         title: "Ruth’s Line & Her 1927 Adoption",
@@ -869,16 +872,16 @@ window.EATON_WATERSHED = {
       phase: "Finale · Free Explore",
       dir: "home",
       num: "17",
-      era: "1504 – 2015",
-      title: "Back to West Falmouth — Explore Any Branch",
+      era: "1504 – Present",
+      title: "Back Home: The Eaton Sisters — Explore Any Branch",
       subtitle: "Drag, Zoom, Click Any Medallion, or Open All 32 Primary Plates",
       conf: "primary",
-      camera: { x: 1540, y: 2840, zoom: 0.90 },
-      focusNodes: ["n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
-      focusStreams: ["clif_final", "ruth_adoptive", "ruth_bio_open"],
+      camera: { x: 1580, y: 2895, zoom: 0.88 },
+      focusNodes: ["n_sisters", "n_wink_ruth", "n_ruth_celtic", "n_ruth_open"],
+      focusStreams: ["eaton_sisters", "clif_final", "ruth_adoptive", "ruth_bio_open"],
       geo: "capecod",
       story: [
-        "From 1504 Yorkshire to Hartford, Salem, Gloucester Harbor, Bunker Hill, Union heavy artillery, WWII Coast Guard service, Gillette’s Trac II, and the Pugwash Conferences—that’s the documented story behind <strong>Clif & Ruth</strong>.",
+        "From 1504 Yorkshire to Hartford, Salem, Gloucester Harbor, Bunker Hill, Union heavy artillery, WWII Coast Guard service, Gillette’s Trac II, and the Pugwash Conferences—that’s the documented story flowing down through <strong>Clif & Ruth</strong> to <strong>the Eaton sisters</strong>.",
         "From here you can drag and zoom anywhere on the chart, click any medallion for its quick bio, or open <strong>Vault &amp; 32 Plates</strong> to inspect every original clipping, portrait, census, monument photo, and colonial book page."
       ],
       historyLesson: {
@@ -921,6 +924,7 @@ window.EATON_WATERSHED = {
     n_ruth_open:     { relation: "Open Chapter · 1927 Adoption", conf: "open", text: "Ruth was adopted under age 2 (shown age 2 at 155 Mason Terrace, Brookline in April 1930). Under M.G.L. c. 46, § 2C, any of the Eaton sisters can request Ruth's original pre-adoption 1927 birth certificate via Massachusetts Form R-109." },
     n_1925:          { relation: "The Eaton sisters' paternal grandparents", conf: "primary", text: "Clifton Theodore Eaton (1902–1962) & Ruth Virginia Hoyt (1901–1989), married 19 Nov 1925 at 6 Park Street, Newburyport 'under an arch of pink chrysanthemums and a lighted wedding bell of pink and white rose petals.'" },
     n_wink_ruth:     { relation: "The Eaton sisters' parents", conf: "primary", text: "Clif 'Wink' Eaton (Clifton Hoyt Eaton, 1928–2015; WWII Coast Guard, Yale '51, HBS, President of Gillette Safety Razor Division & Group VP of Gillette North America, Cooper Canada) & Ruth Leslie McDonald (1927–1998; Mount Holyoke B.A., Yale M.A.)." },
+    n_sisters:       { relation: "Starting point of this tree", conf: "primary", text: "The four daughters of Clif 'Wink' Eaton (1928–2015) and Ruth Leslie McDonald (1927–1998). Every relationship and generation count across this five-century chart is measured upward from the Eaton sisters." },
     f_dickinson:     { relation: "The Eaton sisters' 8th cousin 3× removed", conf: "verified", plates: ["monDickinson"], text: "Poet Emily Dickinson (1830–1886) shares Robert White & Bridget Allgar (the Eaton sisters' 10× great-grandparents; Emily's 7× GGPs via Elder John White's sisters Anna Porter & Mary Loomis). Amherst was originally part of Elder John White's town of Hadley." },
     f_arnold:        { relation: "The Eaton sisters' 3rd cousin 8× removed (NOT direct!)", conf: "verified", plates: ["arnold119"], text: "Revolutionary general turned West Point traitor Benedict Arnold (1741–1801) descended from William Arnold's elder son (Gov. Benedict Arnold), whereas the Eaton line descends cleanly from loyal younger brother Deputy Gov. Stephen Arnold." },
     f_prescott:      { relation: "The Eaton sisters' triple cousin (1st cousin 6×–7× removed)", conf: "verified", plates: ["monPrescott"], text: "Col. William Prescott (1726–1795) commanded the colonial redoubt at the Battle of Bunker Hill (17 June 1775)—'Don't fire until you see the whites of their eyes!' The Eaton sisters descend three separate times from his grandfather Capt. Jonas Prescott." },
