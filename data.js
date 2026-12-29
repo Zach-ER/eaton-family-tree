@@ -355,7 +355,7 @@ window.EATON_WATERSHED = {
     { id: "eaton_ns", name: "Warwickshire / Eaton",  color: "#9c5a22", width: 7.5, kind: "main",
       d: "M 1030 220 C 1030 420, 1030 560, 1030 740 C 1030 1080, 1010 1340, 970 1500 C 1020 1620, 1030 1740, 1040 1850" },
     { id: "kimball",  name: "Suffolk / Kimball",     color: "#9c5a22", width: 4, kind: "braid",
-      d: "M 1110 310 C 1110 500, 1100 620, 1090 740 C 1080 1050, 1050 1320, 970 1500" },
+      d: "M 1110 360 C 1110 510, 1100 620, 1090 740 C 1080 1050, 1050 1320, 970 1500" },
 
     { id: "ri",       name: "Rhode Island / Greene & Arnold", color: "#1f6f68", width: 7.5, kind: "main",
       d: "M 1240 240 C 1240 420, 1240 530, 1240 680 C 1240 880, 1240 1000, 1240 1140 C 1240 1320, 1220 1440, 1180 1560 C 1140 1690, 1090 1770, 1040 1850" },
@@ -365,7 +365,7 @@ window.EATON_WATERSHED = {
     { id: "london",   name: "City of London / Maplet-Gorton", color: "#1f6f68", width: 4.5, kind: "braid",
       d: "M 1350 320 C 1340 500, 1320 620, 1300 760 C 1285 920, 1265 1040, 1240 1140" },
     { id: "payzant",  name: "Normandy / Payzant Huguenots", color: "#2b5d82", width: 5.5, kind: "main",
-      d: "M 1420 1180 C 1420 1340, 1380 1480, 1330 1620 C 1270 1740, 1150 1800, 1040 1850" },
+      d: "M 1475 1130 C 1505 1280, 1485 1475, 1330 1620 C 1270 1740, 1150 1800, 1040 1850" },
 
     // NOVA SCOTIA DELTA COMBINED RIVER -> FANNIE KATE BROWN -> NEWBURYPORT
     { id: "ns_main",  name: "Nova Scotia Delta → Newburyport", color: "#a86b1e", width: 12, kind: "main",
@@ -379,7 +379,7 @@ window.EATON_WATERSHED = {
 
     // SALEM SPLIT (REV. DANE vs SHELDON) -> MERGE -> PATERNAL EATON -> CIVIL WAR
     { id: "dane",     name: "Andover / Rev. Francis Dane", color: "#6b3f7d", width: 6.5, kind: "main",
-      d: "M 1785 680 C 1785 880, 1785 1000, 1785 1160 C 1785 1440, 1805 1620, 1845 1780" },
+      d: "M 1785 720 C 1785 900, 1785 1010, 1785 1160 C 1785 1440, 1805 1620, 1845 1780" },
     { id: "sheldon",  name: "Salem / Sheldon Stream", color: "#9c3f6b", width: 6, kind: "main",
       d: "M 1925 690 C 1925 880, 1925 1000, 1925 1160 C 1925 1440, 1895 1620, 1845 1780" },
     { id: "paternal_eaton", name: "Derry NH / Paternal Eaton (Civil War)", color: "#6b3f7d", width: 9, kind: "main",
@@ -425,6 +425,7 @@ window.EATON_WATERSHED = {
     { id: "n_white_eng", x: 680,  y: 260,  r: 13, color: "#b87d1e", kind: "seed", year: "1585", label: "Robert White & Bridget Allgar", sub: "Shalford, Essex", stopIdx: 4 },
     { id: "n_ingersoll_eng", x: 1570, y: 280, r: 11, color: "#2c528c", kind: "seed", year: "1587", label: "Richard Ingersoll", sub: "Edworth, Bedfordshire", stopIdx: 4 },
     { id: "n_london",    x: 1350, y: 320,  r: 11, color: "#1f6f68", kind: "seed", year: "1608", label: "Mary Maplet", sub: "City of London (Guildhall)", stopIdx: 4 },
+    { id: "n_kimball",   x: 1110, y: 360,  r: 11, color: "#9c5a22", kind: "seed", year: "1634", label: "Richard Kimball", sub: "Rattlesden, Suffolk · Elizabeth", stopIdx: 3 },
 
     // GREAT MIGRATION (1629–1643)
     { id: "n_mayflower2", x: 1570, y: 590, r: 14, color: "#2c528c", kind: "milestone", year: "May 1629", label: "Richard Ingersoll", sub: "2nd Mayflower · Earliest Arrival", stopIdx: 3 },
@@ -432,16 +433,20 @@ window.EATON_WATERSHED = {
     { id: "n_elderwhite", x: 690,  y: 660, r: 14, color: "#b87d1e", kind: "milestone", year: "1632–1636", label: "Elder John White", sub: "Hartford & The Charter Oak", stopIdx: 6 },
     { id: "n_ri_founders",x: 1240, y: 680, r: 14, color: "#1f6f68", kind: "milestone", year: "1635–1643", label: "William Arnold & Surgeon Greene", sub: "Providence & Warwick (2× Ancestor)", stopIdx: 6 },
     { id: "n_prescott_sr",x: 860,  y: 690, r: 11, color: "#a63a2b", kind: "milestone", year: "1640", label: "John Prescott", sub: "Lancaster, MA", stopIdx: 3 },
+    { id: "n_sheldon_me", x: 1925, y: 690, r: 11, color: "#9c3f6b", kind: "seed", year: "c. 1630–1664", label: "Sheldon & Scadlock", sub: "Biddeford, Maine → Salem", stopIdx: 7 },
+    { id: "n_dane_eng",   x: 1785, y: 720, r: 11, color: "#6b3f7d", kind: "seed", year: "1615–1636", label: "John & Francis Dane", sub: "Bishop's Stortford, Herts → MA", stopIdx: 7 },
     { id: "n_johneaton",  x: 1030, y: 740, r: 11, color: "#9c5a22", kind: "milestone", year: "1639–40", label: "John Eaton Sr.", sub: "Salisbury & Haverhill", stopIdx: 3 },
 
     // COLONIAL BRAIDS, SALEM & FRONTIER WARS (1680–1756)
     { id: "n_jonas",      x: 860,  y: 960, r: 13, color: "#a63a2b", kind: "braid", year: "1648–1723", label: "Capt. Jonas Prescott", sub: "3× Direct Ancestor · Groton, MA", stopIdx: 9 },
+    { id: "n_payzant_caen", x: 1475, y: 1130, r: 11, color: "#2b5d82", kind: "seed", year: "1632–1753", label: "Paisant & Noget", sub: "Caen, Normandy → Jersey", stopIdx: 8 },
     { id: "n_jabez",      x: 1240, y: 1140,r: 13, color: "#1f6f68", kind: "milestone", year: "1695", label: "Jabez Greene Sr. & Mary Barton", sub: "Warwick, RI", stopIdx: 9 },
     { id: "n_dane",       x: 1785, y: 1160,r: 14, color: "#6b3f7d", kind: "milestone", year: "1692", label: "Rev. Francis Dane", sub: "Andover Hero · Fought Witch Trials", stopIdx: 7 },
     { id: "n_ephraim",    x: 1925, y: 1160,r: 12, color: "#9c3f6b", kind: "milestone", year: "1692", label: "Ephraim Sheldon Sr.", sub: "Salem Village", stopIdx: 7 },
     { id: "n_longley",    x: 870,  y: 1260,r: 14, color: "#a63a2b", kind: "milestone", year: "27 Jul 1694", label: "Deacon John Longley", sub: "Groton Raid · Captive 4–5 yrs", stopIdx: 8 },
     { id: "n_deborah_e",  x: 970,  y: 1500,r: 12, color: "#b87d1e", kind: "confluence", year: "1751", label: "David Eaton + Deborah White", sub: "Connecticut → Nova Scotia", stopIdx: 2 },
     { id: "n_payzant",    x: 1330, y: 1620,r: 14, color: "#2b5d82", kind: "milestone", year: "1756", label: "Payzant Captivity", sub: "Covey's Is. → Quebec Birth", stopIdx: 8 },
+    { id: "n_ruth_origins", x: 2080, y: 1620, r: 12, color: "#2b6e49", kind: "seed", year: "1775–1867", label: "Edinburgh, Cornwall & Co. Down", sub: "Thomson · Pooley · Stewart · Whigham", stopIdx: 13 },
 
     // REVOLUTION & NOVA SCOTIA DELTA (1775–1880)
     { id: "n_lurvey",     x: 1570, y: 1670,r: 15, color: "#2c528c", kind: "war", year: "8 Aug 1775", label: "Peter Lurvey", sub: "Rev. War Hero · HMS Falcon", stopIdx: 9 },
@@ -691,7 +696,7 @@ window.EATON_WATERSHED = {
       subtitle: "King William’s War (1694) & Seven Years’ War (1756)",
       conf: "verified",
       camera: { x: 860, y: 1470, zoom: 0.80 },
-      focusNodes: ["n_longley", "f_lydia", "n_payzant", "n_ns_delta"],
+      focusNodes: ["n_longley", "f_lydia", "n_payzant_caen", "n_payzant", "n_ns_delta"],
       focusStreams: ["prescott", "fork_lydia", "payzant", "ns_main"],
       geo: "quebec",
       story: [
@@ -902,19 +907,24 @@ window.EATON_WATERSHED = {
     n_white_eng:     { relation: "The Eaton sisters' 10× great-grandparents", conf: "verified", text: "Married 24 June 1585 in Shalford, Essex. Parents of Hartford pioneer Elder John White—and gateway ancestors shared with poet Emily Dickinson and Presidents U.S. Grant, Grover Cleveland & Gerald Ford." },
     n_ingersoll_eng: { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Baptized 1587 in Edworth, Bedfordshire; daughter Joanna baptized 1624/5 in Sutton before the family sailed to Salem in May 1629." },
     n_london:        { relation: "The Eaton sisters' 9× great-grandmother", conf: "verified", text: "Baptized 12 March 1608/9 at St. Lawrence Jewry in the City of London—right beside the Guildhall! Married Warwick pioneer Samuel Gorton in 1628." },
+    n_kimball:       { relation: "The Eaton sisters' 9× great-grandparents", conf: "verified", text: "Richard Kimball & Ursula Scott of Rattlesden, Suffolk sailed April 1634 aboard the Elizabeth from Ipswich, England to Watertown and Ipswich, MA—ancestors of Nova Scotia Planter David Eaton via Rachel Kimball." },
     n_mayflower2:    { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "The family's earliest verified American arrival! Landed at Salem on 15 May 1629 aboard the second ship named the Mayflower (Higginson Fleet)—just nine years after the 1620 Pilgrims." },
     n_mackworth:     { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", plates: ["monMackworth"], text: "First English resident on the east bank of the Presumpscot River in Casco Bay (c. 1630–35)—what became Falmouth, Maine (a frontier trading outpost, distinct from Cape Cod's West Falmouth). Mackworth Island still bears his name." },
     n_elderwhite:    { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", plates: ["monHartford", "monWidener", "monCharterOak"], text: "Sailed on the Lyon (Sep 1632). His first Cambridge homelot on Cow-Yard Row (1632–36) is where Harvard built Gore Hall and later Widener Library! In June 1636 he joined Rev. Thomas Hooker to settle Hartford—his name is carved on the Founders Monument and his house stood next to the Charter Oak." },
     n_ri_founders:   { relation: "The Eaton sisters' 9× & 10× great-grandfathers", conf: "verified", text: "William Arnold (Providence, 1636—alongside Roger Williams!) and Surgeon John Greene (Warwick, 1643) arrived three weeks apart in June 1635. The Eaton sisters descend twice from Surgeon John Greene via sons James and Thomas." },
     n_prescott_sr:   { relation: "The Eaton sisters' 8× & 9× great-grandfather", conf: "verified", text: "Blacksmith from Yorkshire/Lancashire who settled Lancaster, MA in the 1640s with wife Mary Gawkroger; grandfather of triple-ancestor Capt. Jonas Prescott." },
+    n_sheldon_me:    { relation: "The Eaton sisters' 9× & 10× great-grandparents", conf: "verified", text: "Early Maine settler William Scadlock (arr. c. 1630–1633, Biddeford/Cape Porpoise, ME), whose daughter Rebecca Scarlett Scadlock married William Sheldon (1622–1691)—parents of Ephraim Sheldon Sr. and Salem accuser Susannah Sheldon." },
+    n_dane_eng:      { relation: "The Eaton sisters' 9× & 10× great-grandfathers", conf: "verified", text: "Hertfordshire tailor John Dane (Berkhamsted & Bishop's Stortford, author of a surviving Puritan memoir) and his son Rev. Francis Dane (baptized 20 Nov 1615, Bishop's Stortford; King's College, Cambridge), who emigrated to Roxbury & Ipswich, MA around 1636." },
     n_johneaton:     { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Baptized 26 Dec 1590 in Hatton, Warwickshire; settled Salisbury & Haverhill, MA (1639–40) and founded the lineage leading to Nova Scotia Planter David Eaton." },
     n_jonas:         { relation: "The Eaton sisters' triple ancestor (7× & 8× GGF)", conf: "verified", text: "The Eaton sisters descend from Capt. Jonas Prescott (1648–1723) THREE separate times—once via daughter Sarah Prescott (m. Deacon John Longley) and twice via daughter Mary Loker Prescott (m. Benjamin Farnsworth)!" },
+    n_payzant_caen:  { relation: "The Eaton sisters' 6×–8× great-grandparents (Normandy)", conf: "circumstantial", text: "Caen, Normandy Huguenot cloth merchants Samuel Paisant (b. c. 1632) & Judith Des Prés → Antoine Paisant (b. 1660) & Suzanne Lecocq (married 3 June 1685, four months before Louis XIV revoked the Edict of Nantes) → Louis Payzant, who fled France to St. Helier, Jersey and married Condé-sur-Noireau-born Marie Anne Noget (Jan. 1739/40) before sailing to Nova Scotia in June 1753. (Normandy generations above Louis come from published French Huguenot/Payzant research; not yet inspected directly in raw Calvados scans.)" },
     n_jabez:         { relation: "The Eaton sisters' 7× great-grandparents", conf: "verified", text: "Jabez Greene Sr. (1673–1741) & Mary Barton (granddaughter of Samuel Gorton) of Warwick, RI—the literal paternal grandparents of Revolutionary War hero Maj. Gen. Nathanael Greene." },
     n_dane:          { relation: "The Eaton sisters' 9× great-grandfather", conf: "verified", text: "Andover's 77-year-old senior minister who courageously rejected 'spectral evidence' in 1692 and petitioned to stop the Salem Witch Trials even while ~28 of his own family were accused." },
     n_ephraim:       { relation: "The Eaton sisters' 8× great-grandfather", conf: "verified", text: "Maine war refugee who moved with his family to Salem Village; older brother of core Salem accuser Susannah Sheldon." },
     n_longley:       { relation: "The Eaton sisters' 7× great-grandfather", conf: "verified", text: "Captured at age 12 in the 27 July 1694 Abenaki raid on Groton (which killed his parents and five siblings); lived 4–5 years as an adopted Abenaki youth before returning to become Groton's deacon and legislator." },
     n_deborah_e:     { relation: "The Eaton sisters' 5× great-grandparents", conf: "verified", text: "David Eaton (1729–1803) & Deborah White (1732–1790) married in Tolland, CT (10 Oct 1751) and sailed north to Cornwallis, Nova Scotia in 1761 as New England Planters." },
     n_payzant:       { relation: "The Eaton sisters' direct 6× great-grandparents", conf: "verified", text: "Caen, Normandy Huguenot cloth merchant Louis Payzant & Marie Anne Noget fled France via Jersey to Lunenburg, Nova Scotia (1753). Killed 8 May 1756 on Covey's Island, Mahone Bay; one-month-pregnant Marie Anne and their four children were taken as British POWs to Quebec City, where daughter Lisette Payzant was born 26 Dec 1756 (baptized next day at Notre-Dame de Québec). Freed after the 1759 Fall of Quebec, they returned to Nova Scotia in 1760 (subject of Linda G. Layton's A Passion for Survival). Line: Lisette Payzant → Martha Jess → Sarah Alice Weaver → Benjamin Brown → Fannie Kate Brown → Ruth Hoyt → Clif Eaton → the Eaton sisters." },
+    n_ruth_origins:  { relation: "Ruth's earliest documented adoptive roots", conf: "primary", text: "Ruth Leslie McDonald's adoptive family traces across the British Isles: James Thomson & Hellen Bell (m. 22 Oct 1775, Currie/Edinburgh → son David John Thomson b. 1790 Stepney, East London), Thomas & Mary Pooley (1829, Launceston, Cornwall), and John Stewart, Henry Moore & James Stanfield (1847 & 1867 marriages in Clonduff and Drumgooland, County Down, Northern Ireland)." },
     n_lurvey:        { relation: "The Eaton sisters' 5× great-grandfather", conf: "verified", text: "Dogtown farmer & Revolutionary War patriot (DAR #A072444). Grabbed his musket on 8 August 1775 when British sloop HMS Falcon attacked Gloucester Harbor and was killed helping capture 35 British sailors." },
     n_salem_merge:   { relation: "The Eaton sisters' 4× great-grandparents", conf: "verified", text: "Four generations after 1692, Amos Sheldon (Ephraim's descendant) married Mary Phelps (Rev. Francis Dane's descendant)—uniting the accuser's family and the anti-trial minister's family!" },
     n_ns_delta:      { relation: "Six-Family Hub (Kings County, Nova Scotia)", conf: "verified", text: "Between 1753 and 1761, six separate ancestral lines (Eaton, White, Greene, Arnold, Prescott/Longley & Payzant) all settled within 15 miles of each other in Nova Scotia's Annapolis Valley." },
