@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Eaton Family Tree — Five Centuries of Family History (1504–2015)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=24" />
+</head>
+<body>
+
+  <!-- TOP COMMAND BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">Eaton Family Tree</span>
+      <span class="phase-pill" id="phasePill">Part 1 · Going Back ↑</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="hud-btn" id="btnOverview" type="button" title="Zoom out to see all 500 years at once">✦ Full Chart</button>
+      <button class="hud-btn" id="btnAutoPlay" type="button" title="Automatically step through the guided tour">▶ Auto-Play</button>
+      <button class="hud-btn" id="btnToggleCard" type="button" title="Hide or show the story panel">Hide Story</button>
+      <button class="hud-btn hud-btn-gold" id="btnOpenVault" type="button" title="Inspect all primary scans, monuments & confidence audit">Vault &amp; 32 Plates</button>
+    </div>
+  </header>
+
+  <!-- MAIN NON-OVERLAPPING FLEX SPLIT-PANE SHELL -->
+  <div class="app-shell">
+    <!-- LEFT: INTERACTIVE ANTIQUE FAMILY TREE CHART -->
+    <main class="canvas-viewport" id="canvasViewport" aria-label="Interactive 500-year Eaton family tree chart">
+      <svg id="watershedSvg" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Lightweight antique cartographer's meridian grid -->
+        <pattern id="draftGrid" width="160" height="160" patternUnits="userSpaceOnUse">
+          <path d="M 160 0 L 0 0 0 160" fill="none" stroke="rgba(104, 77, 46, 0.11)" stroke-width="1" />
+        </pattern>
+      </defs>
+
+      <g id="worldGroup">
+        <!-- Engraved double-rule map border & parchment cartographic grid -->
+        <rect x="0" y="0" width="2400" height="3200" fill="url(#draftGrid)" />
+
+        <!-- ENGRAVED GEOGRAPHIC TOPOGRAPHY & OCEAN CROSSINGS (Pure static vectors, 60fps!) -->
+        <g id="topoLayer" class="topo-layer" aria-hidden="true">
+          <!-- 1. ENGLAND & NORMANDY UPLANDS (1504–1628, y=50..430) -->
+          <path class="topo-land" d="M 48,48 L 2352,48 L 2352,395 C 2040,425 1820,382 1560,404 C 1280,426 1020,388 740,410 C 460,432 240,398 48,412 Z" />
+          <!-- Yorkshire Pennines & Warwickshire contour rings -->
+          <path class="topo-contour" d="M 730,185 C 770,130 930,120 990,175 C 1050,230 980,295 880,290 C 780,285 695,235 730,185 Z" />
+          <path class="topo-contour" d="M 775,190 C 805,152 910,148 950,182 C 990,218 945,260 875,258 C 805,255 750,224 775,190 Z" />
+          <path class="topo-contour" d="M 1120,235 C 1170,192 1320,192 1380,245 C 1435,295 1370,352 1265,350 C 1165,348 1075,278 1120,235 Z" />
+          <path class="topo-contour" d="M 1165,248 C 1200,218 1295,220 1335,254 C 1370,285 1330,322 1260,320 C 1192,318 1135,276 1165,248 Z" />
+          <path class="topo-contour" d="M 555,250 C 605,205 715,212 750,262 C 780,305 720,348 645,342 C 575,336 515,292 555,250 Z" />
+          <text x="1840" y="168" class="topo-region">OLD ENGLAND</text>
+          <text x="1840" y="188" class="topo-region-sub">Pennine Hills · Midlands · Essex · Thames</text>
+
+          <!-- 2. THE NORTH ATLANTIC CROSSING BAND (1629–1640, y=395..565) -->
+          <path class="topo-sea" d="M 48,412 C 240,398 460,432 740,410 C 1020,388 1280,426 1560,404 C 1820,382 2040,425 2352,395 L 2352,555 C 2060,575 1800,535 1520,560 C 1220,584 920,538 620,564 C 360,586 180,552 48,568 Z" />
+          <!-- Antique copperplate coastal water-lining & wave ripples -->
+          <path class="topo-coast" d="M 48,412 C 240,398 460,432 740,410 C 1020,388 1280,426 1560,404 C 1820,382 2040,425 2352,395" />
+          <path class="topo-ripple" d="M 48,426 C 240,412 460,446 740,424 C 1020,402 1280,440 1560,418 C 1820,396 2040,439 2352,409" />
+          <path class="topo-ripple" d="M 48,554 C 180,538 360,572 620,550 C 920,524 1220,570 1520,546 C 1800,521 2060,561 2352,541" />
+          <path class="topo-coast" d="M 48,568 C 180,552 360,586 620,564 C 920,538 1220,584 1520,560 C 1800,535 2060,575 2352,555" />
+          <!-- Subtle compass rhumb lines across the Atlantic band -->
+          <line x1="2120" y1="340" x2="1150" y2="560" class="topo-rhumb" />
+          <line x1="2120" y1="340" x2="1570" y2="560" class="topo-rhumb" />
+          <line x1="2120" y1="340" x2="690" y2="560" class="topo-rhumb" />
+          <!-- Mid-ocean crossing label & ship markers -->
+          <text x="1960" y="486" class="topo-sea-lbl">THE NORTH ATLANTIC</text>
+          <text x="1960" y="504" class="topo-sea-sub">Great Migration Crossings · 1629–1640</text>
+          <text x="1592" y="482" class="topo-ship-lbl">⚓ 2nd Mayflower · 1629</text>
+          <text x="708" y="486" class="topo-ship-lbl">⚓ Lyon · 1632</text>
+          <text x="1258" y="486" class="topo-ship-lbl">⚓ James · 1635</text>
+
+          <!-- 3. COLONIAL NEW ENGLAND TOPOGRAPHY (1630–1750, y=565..1540) -->
+          <!-- Connecticut River Valley ridges (west) -->
+          <path class="topo-contour" d="M 520,620 C 560,760 555,960 615,1140 C 665,1290 740,1410 830,1485" />
+          <path class="topo-contour" d="M 485,645 C 522,780 518,975 578,1155 C 628,1305 700,1425 790,1500" />
+          <!-- Narragansett Bay coastal indentation (center-south) -->
+          <path class="topo-bay" d="M 1165,670 C 1220,630 1335,638 1365,710 C 1390,770 1355,865 1300,905 C 1245,945 1170,920 1150,845 C 1130,775 1125,700 1165,670 Z" />
+          <path class="topo-ripple" d="M 1185,692 C 1225,664 1312,670 1335,724 C 1354,768 1326,842 1285,872 C 1244,900 1188,882 1174,826 C 1160,774 1155,714 1185,692 Z" />
+          <!-- Massachusetts Bay & Casco Bay hills (east) -->
+          <path class="topo-contour" d="M 1640,610 C 1740,580 1890,605 1965,685 C 2040,765 2035,910 1955,975 C 1875,1040 1710,1020 1635,925 C 1575,850 1560,635 1640,610 Z" />
+          <path class="topo-contour" d="M 1690,655 C 1765,632 1870,652 1925,712 C 1978,770 1972,875 1915,922 C 1858,970 1742,955 1688,885 C 1644,830 1630,675 1690,655 Z" />
+          <text x="1960" y="835" class="topo-region">NEW ENGLAND</text>
+          <text x="1960" y="855" class="topo-region-sub">Casco Bay · Merrimack · Narragansett</text>
+
+          <!-- 4. THE BAY OF FUNDY CROSSING BAND & NOVA SCOTIA (1753–1880, y=1525..2060) -->
+          <!-- Engraved sea-crossing band between New England and Nova Scotia (same copperplate style as North Atlantic!) -->
+          <path class="topo-sea" d="M 48,1555 C 280,1538 560,1578 860,1552 C 1090,1532 1280,1572 1465,1548 L 1465,1655 C 1275,1678 1085,1638 855,1662 C 560,1688 280,1648 48,1666 Z" />
+          <path class="topo-coast" d="M 48,1555 C 280,1538 560,1578 860,1552 C 1090,1532 1280,1572 1465,1548" />
+          <path class="topo-ripple" d="M 48,1569 C 280,1552 560,1592 860,1566 C 1090,1546 1280,1586 1465,1562" />
+          <path class="topo-ripple" d="M 48,1652 C 280,1634 560,1674 855,1648 C 1085,1624 1275,1664 1465,1641" />
+          <path class="topo-coast" d="M 48,1666 C 280,1648 560,1688 855,1662 C 1085,1638 1275,1678 1465,1655" />
+          <text x="580" y="1605" class="topo-sea-lbl" text-anchor="end">THE BAY OF FUNDY</text>
+          <text x="580" y="1624" class="topo-sea-sub" text-anchor="end">Between Maine &amp; Nova Scotia, Canada</text>
+          <text x="1035" y="1608" class="topo-ship-lbl">⚓ 1760–61 Planters → Nova Scotia</text>
+
+          <!-- Nova Scotia / Annapolis Valley land basin & return sea crossing south to Massachusetts -->
+          <path class="topo-land" d="M 740,1675 C 880,1635 1220,1640 1370,1710 C 1455,1750 1460,1890 1365,1965 C 1255,2045 920,2050 790,1975 C 685,1915 660,1702 740,1675 Z" />
+          <path class="topo-contour" d="M 805,1715 C 915,1678 1175,1680 1285,1738 C 1350,1772 1352,1872 1285,1924 C 1205,1984 965,1988 860,1934 C 778,1892 742,1742 805,1715 Z" />
+          <text x="695" y="1822" class="topo-region" text-anchor="end">NOVA SCOTIA</text>
+          <text x="695" y="1842" class="topo-region-sub" text-anchor="end">Annapolis Valley · Kings County, Canada</text>
+
+          <!-- Return coastal passage back south across the Gulf of Maine to Massachusetts (1856–1896) -->
+          <path class="topo-sea" d="M 780,2022 C 950,2006 1160,2038 1345,2018 L 1345,2102 C 1160,2122 950,2090 780,2106 Z" />
+          <path class="topo-coast" d="M 780,2022 C 950,2006 1160,2038 1345,2018" />
+          <path class="topo-ripple" d="M 780,2036 C 950,2020 1160,2052 1345,2032" />
+          <path class="topo-ripple" d="M 780,2088 C 950,2076 1160,2108 1345,2088" />
+          <path class="topo-coast" d="M 780,2106 C 950,2090 1160,2122 1345,2102" />
+          <text x="1085" y="2066" class="topo-ship-lbl">⚓ 1856–1896 Return to Massachusetts</text>
+
+          <!-- Atlantic crossing band for Ruth's Celtic line (east margin, y=1720..2480) -->
+          <path class="topo-bay" d="M 1975,1640 C 2060,1600 2230,1625 2295,1720 C 2350,1800 2345,2080 2285,2210 C 2225,2340 2050,2360 1985,2240 C 1935,2145 1925,1665 1975,1640 Z" />
+          <path class="topo-ripple" d="M 2005,1680 C 2070,1648 2205,1668 2258,1744 C 2302,1808 2298,2050 2248,2160 C 2198,2268 2065,2282 2014,2185 C 1974,2108 1966,1702 2005,1680 Z" />
+          <text x="2140" y="1825" class="topo-sea-lbl" text-anchor="middle">NORTH ATLANTIC</text>
+          <text x="2140" y="1843" class="topo-sea-sub" text-anchor="middle">Scotland · Cornwall · Co. Down → PEI</text>
+
+          <!-- 5. MERRIMACK HILLS, GREATER BOSTON & CAPE COD (1860–2015, y=2080..3140) -->
+          <!-- Southern NH / Merrimack contour rings -->
+          <path class="topo-contour" d="M 1575,2105 C 1650,2048 1820,2055 1885,2130 C 1945,2198 1900,2315 1795,2335 C 1685,2355 1530,2278 1535,2185 C 1538,2145 1550,2124 1575,2105 Z" />
+          <path class="topo-contour" d="M 1625,2135 C 1682,2092 1795,2098 1842,2152 C 1885,2202 1852,2282 1778,2296 C 1700,2312 1592,2256 1596,2190 C 1598,2162 1606,2148 1625,2135 Z" />
+          <text x="1950" y="2185" class="topo-region">MERRIMACK VALLEY</text>
+          <text x="1950" y="2205" class="topo-region-sub">Derry &amp; Londonderry, NH</text>
+
+          <!-- Cape Cod Bay & Buzzards Bay curved shoreline framing West Falmouth -->
+          <path class="topo-bay" d="M 1180,2770 C 1340,2685 1660,2685 1840,2780 C 1970,2850 1985,3020 1855,3105 C 1725,3188 1355,3192 1190,3105 C 1055,3032 1050,2840 1180,2770 Z" />
+          <path class="topo-ripple" d="M 1235,2808 C 1370,2738 1635,2738 1785,2818 C 1892,2875 1905,3008 1798,3075 C 1690,3142 1382,3145 1244,3075 C 1132,3016 1128,2864 1235,2808 Z" />
+          <text x="1965" y="2948" class="topo-sea-lbl">BUZZARDS BAY &amp; CAPE COD</text>
+          <text x="1965" y="2966" class="topo-sea-sub">Brookline · Newburyport · West Falmouth</text>
+        </g>
+
+        <rect x="34" y="34" width="2332" height="3132" fill="none" stroke="#6b4e2e" stroke-width="3" opacity="0.45" />
+        <rect x="44" y="44" width="2312" height="3112" fill="none" stroke="#6b4e2e" stroke-width="1" stroke-dasharray="10 6" opacity="0.35" />
+
+        <!-- Subtle antique watercolor washes at the two great confluences (no blur filters!) -->
+        <circle cx="1040" cy="1850" r="145" fill="#c79546" opacity="0.10" />
+        <circle cx="1040" cy="1850" r="145" fill="none" stroke="#8c6228" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.32" />
+        <circle cx="1540" cy="2950" r="170" fill="#c79546" opacity="0.11" />
+        <circle cx="1540" cy="2950" r="170" fill="none" stroke="#8c6228" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.32" />
+
+        <!-- Lightweight vector antique compass rose (upper right open parchment) -->
+        <g transform="translate(2120, 340)" opacity="0.34" stroke="#5c4226" fill="none" aria-hidden="true">
+          <circle cx="0" cy="0" r="88" stroke-width="1.4" />
+          <circle cx="0" cy="0" r="76" stroke-width="0.9" stroke-dasharray="3 4" />
+          <polygon points="0,-88 12,-14 0,0 -12,-14" fill="#5c4226" />
+          <polygon points="0,88 12,14 0,0 -12,14" />
+          <polygon points="-88,0 -14,-12 0,0 -14,12" />
+          <polygon points="88,0 14,-12 0,0 14,12" fill="#5c4226" />
+          <line x1="-58" y1="-58" x2="58" y2="58" stroke-width="0.9" />
+          <line x1="58" y1="-58" x2="-58" y2="58" stroke-width="0.9" />
+          <text x="0" y="-96" text-anchor="middle" fill="#5c4226" stroke="none" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="700">N</text>
+          <text x="0" y="112" text-anchor="middle" fill="#5c4226" stroke="none" font-family="Playfair Display, Georgia, serif" font-size="14">S</text>
+          <text x="104" y="5" text-anchor="middle" fill="#5c4226" stroke="none" font-family="Playfair Display, Georgia, serif" font-size="14">E</text>
+          <text x="-104" y="5" text-anchor="middle" fill="#5c4226" stroke="none" font-family="Playfair Display, Georgia, serif" font-size="14">W</text>
+        </g>
+
+        <!-- Antique engraved cartouche title on parchment -->
+        <g transform="translate(120, 2860)" opacity="0.58" aria-hidden="true">
+          <rect x="0" y="0" width="420" height="128" fill="#f6ecd7" stroke="#6b4e2e" stroke-width="1.6" />
+          <rect x="6" y="6" width="408" height="116" fill="none" stroke="#6b4e2e" stroke-width="0.8" />
+          <text x="210" y="38" text-anchor="middle" fill="#5c4226" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2.4">A GENEALOGICAL CHART OF</text>
+          <text x="210" y="72" text-anchor="middle" fill="#231a12" font-family="Playfair Display, Georgia, serif" font-size="25" font-weight="700">Eaton Family Tree</text>
+          <text x="210" y="98" text-anchor="middle" fill="#6b4e2e" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15">Tudor England &amp; Normandy to New England, 1504–2015</text>
+        </g>
+
+        <!-- Side-bank decorative zone headers -->
+        <g class="zone-headers" aria-hidden="true">
+          <text x="350" y="640" class="zone-title">WEST SIDE-FORKS</text>
+          <text x="350" y="662" class="zone-sub">Poets · Bunker Hill · First American Nun · Nobel Peace</text>
+          <text x="2180" y="1140" class="zone-title" text-anchor="middle">EAST FORK</text>
+          <text x="2180" y="1162" class="zone-sub" text-anchor="middle">Salem Accuser</text>
+        </g>
+
+        <!-- Dynamic layers populated by app.js -->
+        <g id="erasLayer"></g>
+        <g id="streamsLayer"></g>
+        <g id="nodesLayer"></g>
+      </g>
+    </svg>
+
+    <!-- FLOATING INTRO PROMPT (on Stop 01 before first interaction, subtle) -->
+    <div class="canvas-hint" id="canvasHint">
+      Drag chart to pan · Scroll to zoom · Click any medallion or use <strong>← / →</strong>
+    </div>
+
+    <!-- BOTTOM-LEFT SYNCED ANTIQUE NORTH ATLANTIC MINI-MAP -->
+    <section class="geo-card" id="geoCard" aria-label="Synced antique transatlantic mini-map">
+      <div class="geo-bar">
+        <span class="geo-title" id="geoLabel">Brookline, Newburyport &amp; West Falmouth</span>
+        <div class="geo-btns">
+          <button class="geo-icon-btn" id="btnGeoExpand" type="button" title="Expand or shrink map">⤢</button>
+          <button class="geo-icon-btn" id="btnGeoCollapse" type="button" title="Collapse map">−</button>
+        </div>
+      </div>
+      <div class="geo-map-wrap" id="geoMapWrap">
+        <svg class="geo-svg" id="geoSvg" viewBox="0 0 1000 562">
+          <image href="images/antique_atlantic_map.jpg" x="0" y="0" width="1000" height="562" preserveAspectRatio="xMidYMid slice" />
+          <g id="geoBeaconLayer"></g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- BOTTOM CHAPTER SCRUBBER & CAMERA ZOOM CONTROLS -->
+    <nav class="dock" aria-label="Guided tour chapters and zoom controls">
+      <div class="dock-track" id="dockTrack">
+        <!-- Populated dynamically with Roots / Overview / History dots -->
+      </div>
+      <div class="dock-sep"></div>
+      <div class="zoom-controls" aria-label="Map zoom controls">
+        <button class="zoom-btn" id="btnZoomOut" type="button" title="Zoom out">−</button>
+        <span class="zoom-pct" id="zoomPct">100%</span>
+        <button class="zoom-btn" id="btnZoomIn" type="button" title="Zoom in">+</button>
+        <button class="zoom-btn zoom-fit" id="btnRefocus" type="button" title="Re-center on current stop">◎</button>
+      </div>
+    </nav>
+  </main>
+
+  <!-- RIGHT NON-OVERLAPPING ARCHIVAL STORY PANE -->
+  <div class="folio-pane" id="storyCard" role="region" aria-label="Guided family story panel" aria-live="polite">
+    <div class="story-header">
+      <div class="story-meta-row">
+        <span class="dir-badge" id="dirBadge">Start</span>
+        <span class="era-tag" id="eraTag">1928 – 2015</span>
+        <span class="conf-badge" id="confBadge" tabindex="0"></span>
+      </div>
+      <h1 class="story-title" id="storyTitle"></h1>
+      <div class="story-subtitle" id="storySubtitle"></div>
+    </div>
+
+    <div class="story-body" id="storyBody">
+      <!-- Narrative paragraphs, history beat, and archival scan strip injected here -->
+    </div>
+
+    <div class="story-footer">
+      <button class="nav-btn" id="btnPrev" type="button" title="Previous stop (Left Arrow)">← Back</button>
+      <span class="step-readout" id="stepReadout">01 / 17</span>
+      <button class="nav-btn nav-btn-primary" id="btnNext" type="button" title="Next stop (Right Arrow or Space)">Next →</button>
+    </div>
+  </div>
+  </div>
+
+  <!-- EVIDENCE & 32-PLATE VAULT MODAL -->
+  <div class="modal-backdrop" id="vaultModal" role="dialog" aria-modal="true" aria-labelledby="vaultTitle">
+    <div class="vault-sheet">
+      <div class="vault-head">
+        <div>
+          <h2 id="vaultTitle">Evidence Audit, Primary Scans &amp; Monuments (32 Plates)</h2>
+          <p class="vault-sub">Plain-English confidence grades across 500 years—hover any badge or filter below.</p>
+        </div>
+        <button class="hud-btn hud-btn-gold" id="btnCloseVault" type="button">Close (Esc)</button>
+      </div>
+
+      <div class="vault-legend" id="vaultLegend"></div>
+
+      <div class="vault-toolbar">
+        <input type="search" id="vaultSearch" class="vault-search" placeholder="Search ancestor, war, town, or record (e.g. Lurvey, Arnold, Salem, 1629, Dickinson)..." />
+        <div class="vault-filters" id="vaultFilters"></div>
+      </div>
+
+      <div class="vault-scroll">
+        <div class="vault-table-wrap">
+          <table class="vault-table">
+            <thead>
+              <tr>
+                <th>Ancestor / Event</th>
+                <th>Place</th>
+                <th>Branch</th>
+                <th>Confidence</th>
+                <th>Primary Proof Basis</th>
+              </tr>
+            </thead>
+            <tbody id="vaultTableBody"></tbody>
+          </table>
+        </div>
+
+        <h3 class="vault-gallery-head">All 32 Primary Scans, Portraits &amp; Monuments <span>(click any plate to zoom full-screen)</span></h3>
+        <div class="vault-gallery" id="vaultGallery"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN ZOOMABLE ARCHIVAL PLATE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-bar">
+      <div>
+        <h3 class="lb-title" id="lbTitle"></h3>
+        <div class="lb-cite" id="lbCite"></div>
+      </div>
+      <div class="lb-actions">
+        <button class="hud-btn" id="lbPrev" type="button" title="Previous plate">←</button>
+        <button class="hud-btn" id="lbNext" type="button" title="Next plate">→</button>
+        <button class="hud-btn" id="lbZoomOut" type="button" title="Zoom out">−</button>
+        <button class="hud-btn" id="lbZoom" type="button" title="Reset or toggle 200% zoom">Fit</button>
+        <button class="hud-btn" id="lbZoomIn" type="button" title="Zoom in">+</button>
+        <button class="hud-btn hud-btn-gold" id="lbClose" type="button">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-caption">
+      <span id="lbCaptionText"></span>
+      <span id="lbConfBadge"></span>
+    </div>
+  </div>
+
+  <script src="data.js?v=24"></script>
+  <script src="app.js?v=24"></script>
+</body>
+</html>
